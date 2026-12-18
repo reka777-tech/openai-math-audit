@@ -1,0 +1,686 @@
+{
+ "modules": 212301,
+ "edges": 501112,
+ "roots": 235,
+ "external_top": [
+  [
+   "Mathlib",
+   85528
+  ],
+  [
+   "HodgeConjecture",
+   561
+  ],
+  [
+   "Lean",
+   374
+  ],
+  [
+   "all",
+   308
+  ],
+  [
+   "PrimeNumberTheoremAnd",
+   244
+  ],
+  [
+   "Std",
+   23
+  ],
+  [
+   "Batteries",
+   21
+  ],
+  [
+   "Init",
+   12
+  ],
+  [
+   "StrongPNT",
+   12
+  ],
+  [
+   "RellichKondrachov",
+   9
+  ]
+ ],
+ "fanin_top": [
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Realize"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.LogPrice"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Kirsz"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Defs"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Crossing"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Comparison"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Tropical.Trajectory"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Tropical.Simulation"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Tropical.Separation"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Tropical.Object"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Tropical.Laws"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Tropical.Crossing"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Tropical.Block"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Robust.TargetPrice"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Robust.TablePush"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Robust.Table"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Robust.Spec"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Robust.Routes"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Robust.Labels"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Robust.Grid"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Robust.Final"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Robust.BlockSpec"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Robust.AmplifyPrice"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Robust.AmplifierSpec"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Price.Width"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Price.Sums"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Price.Power"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Price.Basic"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Price"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Layout.Restrictions"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Layout.Basic"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Layout"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Dual.Symmetric"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Dual.Separation"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SoupFast"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SoupCalculus"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Soup"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SocketCharge"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorTree"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorSpec"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorRound"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorProgress"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorNumeric"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorMeso"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorGraded"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorFast"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorDecision"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorConstruction"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorBlock"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Scale"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBSlabs"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBRows"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBProfile"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBOutput"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseAWeave"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseASpeed"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseALoomHost"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseALoom"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseABus"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseA"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchUncross"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchStraighten"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchSpec"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchPolygon"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchNetwork"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchLocal"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchInitial"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchFinish"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchDecoder"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchCut"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchCrossing"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Near"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.MesoSpec"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Map"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Jobs"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostVerify"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostSimulate"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostPacket"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostNetwork"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostCodec"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostCargo"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Host"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarZipper"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarStep"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarSpec"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarSocket"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarReset"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarReplace"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarProject"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarKnit"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarExpand"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Final"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskWindow"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskSpec"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskRouting"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskPanel"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskEuler"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskCable"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskBasic"
+  ],
+  [
+   25,
+   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Disk"
+  ]
+ ],
+ "closure_sizes": {
+  "ComparatorChallenges.HodgeConjectureCMAbelianVarieties.Solution": 33170,
+  "OAI.Algebra.AffineCancellation.Main": 55,
+  "OAI.Algebra.AuslanderReiten.All": 732,
+  "OAI.Algebra.Drinfeld.Completion": 21,
+  "OAI.Algebra.Finitistic.Main": 546,
+  "OAI.Algebra.FinitisticAsymmetry.Main": 588,
+  "OAI.Algebra.GroupRing.Main": 123,
+  "OAI.Algebra.OddKaplansky.Main": 138,
+  "OAI.AlgebraicGeometry.AbhyankarSathaye.Counterexample": 15,
+  "OAI.AlgebraicGeometry.CartierSections.ChartCompactness": 13,
+  "OAI.AlgebraicGeometry.CharacterVarieties.Seams.ProducedSolution": 79,
+  "OAI.AlgebraicGeometry.CommutingDerivations.OrdinaryExtraMain": 32,
+  "OAI.AlgebraicGeometry.PlaneCurves.Nagata": 117,
+  "OAI.AlgebraicGeometry.Seshadri.Main": 421,
+  "OAI.AlgebraicGeometry.StableCoordinate.Principal": 109,
+  "OAI.AlgebraicGeometry.SurfaceCones.CandidateRing": 11,
+  "OAI.AlgebraicGeometry.ZilberPink.EffectiveTheorems": 13519,
+  "OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.Final": 2569,
+  "OAI.Analysis.BackwardIntertwiners.AlgebraCorollary": 23,
+  "OAI.Analysis.BiholderTransport.Main": 645,
+  "OAI.Analysis.C0Absorption.Main": 34,
+  "OAI.Analysis.CharacterCriterion.Main": 62,
+  "OAI.Analysis.Conductivity.Main": 595,
+  "OAI.Analysis.Cotype.Main": 125,
+  "OAI.Analysis.CoulombIonization.Main": 607,
+  "OAI.Analysis.Daugavet.Main": 28,
+  "OAI.Analysis.DiamondDistortion.Descent": 32,
+  "OAI.Analysis.DirectCrouzeix.CompleteBound": 41,
+  "OAI.Analysis.FactorGeneration.Main": 93,
+  "OAI.Analysis.ForestSpace.Main": 20,
+  "OAI.Analysis.Fourier.LocalSmoothing.Comparator": 2261,
+  "OAI.Analysis.FourierLLogL.PaperMain": 156,
+  "OAI.Analysis.GroupDeterminants.Main": 155,
+  "OAI.Analysis.HenonEmden.Main": 96,
+  "OAI.Analysis.HyperbolicCones.Main": 86,
+  "OAI.Analysis.IntegralMeans.Main": 38,
+  "OAI.Analysis.IntegralMeans.SharpEndpoints": 47,
+  "OAI.Analysis.Kaplansky.Main": 123,
+  "OAI.Analysis.Laughlin.Main": 1258,
+  "OAI.Analysis.LiebThirring.Main": 38,
+  "OAI.Analysis.LienardCycles.Main": 146,
+  "OAI.Analysis.LipschitzEquivalence.Main": 60,
+  "OAI.Analysis.Littlewood.Main": 24,
+  "OAI.Analysis.LpDimension.Main": 44,
+  "OAI.Analysis.Mahler.Classification": 237,
+  "OAI.Analysis.Mahler.MainTheorem": 229,
+  "OAI.Analysis.MarkovType.Main": 207,
+  "OAI.Analysis.MetricEntropy.Main": 52,
+  "OAI.Analysis.ModularRecovery.Recovery": 21,
+  "OAI.Analysis.Nonexpansive.Main": 86,
+  "OAI.Analysis.NumericalRange.Main": 48,
+  "OAI.Analysis.ProductSpaces.Main": 22,
+  "OAI.Analysis.ProductSpaces.WeakNullity": 4,
+  "OAI.Analysis.RecursivePotentials.Challenge": 12,
+  "OAI.Analysis.RieszRectifiability.Uniformity.Rectifiability": 799,
+  "OAI.Analysis.SegmentLenses.Main": 11,
+  "OAI.Analysis.SignedDisk.Main": 39,
+  "OAI.Analysis.SphereIsometry.Extension": 63,
+  "OAI.Analysis.Steinitz.Main": 29,
+  "OAI.Analysis.StrictMeans.Main": 94,
+  "OAI.Analysis.StructuralCrouzeix.Endpoint": 60,
+  "OAI.Analysis.SymmetricDomains.Main": 335,
+  "OAI.Analysis.TraceCone.FiniteIdeal": 2,
+  "OAI.Analysis.TraceCone.IdealTransport": 3,
+  "OAI.Analysis.TracialSplitting.Challenge": 51,
+  "OAI.Analysis.TreePotential.Main": 46,
+  "OAI.Analysis.TriangularHilbert.Main": 105,
+  "OAI.Analysis.Unitarizability.AllDiscrete": 39,
+  "OAI.Analysis.VlasovMaxwell.Main": 207,
+  "OAI.CategoryTheory.Globular.ElementaryExpansion": 56,
+  "OAI.Combinatorics.Automata.Main": 16,
+  "OAI.Combinatorics.CliqueFree.Main": 31,
+  "OAI.Combinatorics.CompleteCrossing.Main": 300,
+  "OAI.Combinatorics.Crossing.Main": 339,
+  "OAI.Combinatorics.CycleDecomposition.Main": 34,
+  "OAI.Combinatorics.DiscreteConvexity.Main": 36,
+  "OAI.Combinatorics.EuclideanRamsey.Main": 28,
+  "OAI.Combinatorics.ExpectationThreshold.Main": 47,
+  "OAI.Combinatorics.GotsmanLinial.Main": 22,
+  "OAI.Combinatorics.GraphThreshold.Main": 37,
+  "OAI.Combinatorics.HadwigerCounterexample.Main": 288,
+  "OAI.Combinatorics.HoneycombChords.BridgeMass": 98,
+  "OAI.Combinatorics.IndependentSets.Main": 454,
+  "OAI.Combinatorics.InfiniteMatroid.Main": 25,
+  "OAI.Combinatorics.KMedianRecovery.Main": 506,
+  "OAI.Combinatorics.MatrixRemoval.Main": 61,
+  "OAI.Combinatorics.MatroidCounting.CommonBases": 1,
+  "OAI.Combinatorics.PerfectMatching.Main": 18,
+  "OAI.Combinatorics.PlanarL1.Embedding": 63,
+  "OAI.Combinatorics.ProgressionColoring.Main": 115,
+  "OAI.Combinatorics.Ryser.Construction.Main": 217,
+  "OAI.Combinatorics.Ryser.OddExtensions": 219,
+  "OAI.Combinatorics.SecondNeighborhood.Main": 43,
+  "OAI.Combinatorics.Sensitivity.Separation": 42,
+  "OAI.Combinatorics.SparsestCut.Main": 55,
+  "OAI.Combinatorics.SphericalRamsey.Main": 18,
+  "OAI.Combinatorics.Sunflower.FixedBase": 7272,
+  "OAI.Combinatorics.ThinTrees.Main": 72,
+  "OAI.Combinatorics.TreewidthL1.Main": 33,
+  "OAI.Combinatorics.TwoWayAutomata.ExplicitFamily": 41,
+  "OAI.Combinatorics.TwoWayAutomata.Main": 19,
+  "OAI.Computability.BinPacking.Main": 284,
+  "OAI.Computability.DegreeRigidity.Main": 974,
+  "OAI.Computability.DepthThree.Main": 175,
+  "OAI.Computability.FourierCircuit.Main": 51,
+  "OAI.Computability.FourierTransform.Main": 89,
+  "OAI.Computability.IntegerMultiplication.Main": 443,
+  "OAI.Computability.Logspace.Equality": 39,
+  "OAI.Computability.LoopMatching.Main": 134,
+  "OAI.Computability.MatchingCount.BinarySolve": 112,
+  "OAI.Computability.MaxCut.Main": 372,
+  "OAI.Computability.MultitapeWeakETH.Main": 2739,
+  "OAI.Computability.MultitapeWeakETH.NearRoot": 5571,
+  "OAI.Computability.NearSquareRoot.Main": 3225,
+  "OAI.Computability.PerfectCompleteness.Theorem11": 843,
+  "OAI.Computability.RandomMean.Main": 89,
+  "OAI.Computability.RationalHitting.Main": 53,
+  "OAI.Computability.SpaceSimulation.Main": 49,
+  "OAI.Computability.Superstring.Main": 51,
+  "OAI.Computability.UniqueGames.Theorem": 472,
+  "OAI.Computability.VPVNP.ClassSeparation": 3189,
+  "OAI.Computability.VertexCover.Main": 351,
+  "OAI.Geometry.Arnold.Main": 36,
+  "OAI.Geometry.Borsuk.Counterexample": 267,
+  "OAI.Geometry.ConjugatePoints.ThreeManifold": 19,
+  "OAI.Geometry.DoublingHilbert.CompactBanach": 28,
+  "OAI.Geometry.DoublingHilbert.Main": 12,
+  "OAI.Geometry.HarmonicGrowth.Main": 36,
+  "OAI.Geometry.Hirsch.Main": 158,
+  "OAI.Geometry.HyperbolicGroups.Main": 417,
+  "OAI.Geometry.IsometricImmersion.Main": 446,
+  "OAI.Geometry.Kahler.Main": 119,
+  "OAI.Geometry.KahlerSplitting.Main": 46,
+  "OAI.Geometry.LatticeCovering.Main": 41,
+  "OAI.Geometry.LogVolume.BrunnMinkowski": 1,
+  "OAI.Geometry.NodalSets.Main": 1068,
+  "OAI.Geometry.PeriodicTiling.Counterexample": 121,
+  "OAI.Geometry.PinnedDistances.Main": 47,
+  "OAI.Geometry.PlaneColoring.Five": 70,
+  "OAI.Geometry.PlaneColoring.Seven": 8,
+  "OAI.Geometry.PolarProducts.Main": 46,
+  "OAI.Geometry.ProjectionBodies.Main": 33,
+  "OAI.Geometry.ProjectionBody.Counterexample": 41,
+  "OAI.Geometry.ProjectionVolume.ProductCounterexample": 29,
+  "OAI.Geometry.QuadricBundles.Main": 34,
+  "OAI.Geometry.SmoothPoincare": 2616,
+  "OAI.Geometry.SmoothPoincareClearing": 3637,
+  "OAI.Geometry.SmoothYau.ProductMetric.SphereProduct": 342,
+  "OAI.Geometry.SmoothYau.SphereMetric.ThreeSphere": 331,
+  "OAI.Geometry.TamingCompatibility.Main": 582,
+  "OAI.Geometry.WeakHessian.Main": 542,
+  "OAI.Geometry.WeakMTW.Convexity": 162,
+  "OAI.GroupTheory.ArtinCAT0.Main": 20,
+  "OAI.GroupTheory.Hyperbolic.Main": 29,
+  "OAI.GroupTheory.SimpleAmenable.Main": 550,
+  "OAI.GroupTheory.Thompson.Main": 68,
+  "OAI.GroupTheory.UniversalGroup.Main": 50,
+  "OAI.Hierarchy.Strict": 21408,
+  "OAI.InformationTheory.AmplitudeDamping.Main": 35,
+  "OAI.InformationTheory.BooleanNoise.Main": 43,
+  "OAI.InformationTheory.QuantumCircuit.Main": 22,
+  "OAI.InformationTheory.QuantumCircuit.Parity": 21,
+  "OAI.LinearAlgebra.CirculantHadamard.Main": 68,
+  "OAI.LinearAlgebra.FiniteFourier.BatchedTheorem": 8033,
+  "OAI.LinearAlgebra.FiniteFourier.Main": 8115,
+  "OAI.LinearAlgebra.MatrixFields.Conclusions.AllFieldsBound": 350,
+  "OAI.LinearAlgebra.SpectralBooks.ExactExponent": 592,
+  "OAI.MathematicalPhysics.CriticalMixing.Main": 593,
+  "OAI.MathematicalPhysics.CriticalSK.Rayleigh": 29,
+  "OAI.MeasureTheory.Falconer.Main": 719,
+  "OAI.MeasureTheory.SelfSimilar.Main": 57,
+  "OAI.ModelTheory.Categoricity.Main": 15,
+  "OAI.ModelTheory.Choiceless.Separation": 26,
+  "OAI.NumberTheory.ABC.Effective.Main": 569,
+  "OAI.NumberTheory.ABC.Main": 507,
+  "OAI.NumberTheory.Beal.FermatLastTheorem": 925,
+  "OAI.NumberTheory.Beal.GCD": 924,
+  "OAI.NumberTheory.DirichletL.Hecke.Nonvanishing": 2925,
+  "OAI.NumberTheory.DirichletL.Nonvanishing": 2924,
+  "OAI.NumberTheory.EffectiveVojta.SolverTheorems": 1271,
+  "OAI.NumberTheory.EgyptianFractions.Main": 290,
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.FormalConjectures": 1076,
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Main": 1075,
+  "OAI.NumberTheory.GaussianMoat.Main": 41,
+  "OAI.NumberTheory.Jacobsthal.Conclusions.QuadraticBound": 813,
+  "OAI.NumberTheory.PowerFree.Main": 63,
+  "OAI.NumberTheory.SiegelZeros.Conclusions.Theorem": 201,
+  "OAI.NumberTheory.SingleFold.Main": 28,
+  "OAI.NumberTheory.Transcendence.CurvePeriods.ApproximationAndSubspace": 951,
+  "OAI.NumberTheory.Transcendence.CurvePeriods.PiApproximation": 951,
+  "OAI.NumberTheory.Transcendence.Exponential.EulerPi": 804,
+  "OAI.NumberTheory.Transcendence.Exponential.FourExponentials": 4807,
+  "OAI.NumberTheory.Transcendence.Exponential.Powers": 807,
+  "OAI.NumberTheory.Transcendence.MixedTate.HoffmanBasis": 705,
+  "OAI.NumberTheory.Transcendence.MixedTate.NumericalPeriods": 857,
+  "OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues": 706,
+  "OAI.NumberTheory.Transcendence.MixedTate.ZagierMZV": 706,
+  "OAI.NumberTheory.Transcendence.PadicLogarithms.AlgebraicIndependence": 293,
+  "OAI.NumberTheory.Transcendence.PadicSchanuel.Theorem": 6304,
+  "OAI.NumberTheory.Transcendence.Schanuel": 5983,
+  "OAI.NumberTheory.Transcendence.Schanuel.Discrepancy": 5983,
+  "OAI.NumberTheory.Vojta.Main": 1257,
+  "OAI.NumberTheory.Vojta.Unbounded.Four.MinimalException": 828,
+  "OAI.NumberTheory.Vojta.Unbounded.RelativeTruncatedHeight": 1185,
+  "OAI.NumberTheory.Vojta.Unbounded.SharpHigherAbc": 857,
+  "OAI.Optimization.LinearProgramming.Feasibility": 1519,
+  "OAI.Optimization.LinearProgramming.Optimization": 1552,
+  "OAI.Probability.Ballisticity.Main": 513,
+  "OAI.Probability.BinarySweep.Main": 192,
+  "OAI.Probability.ClassicalON.Main": 117,
+  "OAI.Probability.ContinuumTransition.Main": 161,
+  "OAI.Probability.CoordinateSweeps.Main": 34,
+  "OAI.Probability.CriticalZ3.Main": 34,
+  "OAI.Probability.EntangledGames.Main": 30,
+  "OAI.Probability.FirstPassage.BoundaryCurve": 195,
+  "OAI.Probability.FreeIsing.Main": 891,
+  "OAI.Probability.GaussianPropeller.Main": 47,
+  "OAI.Probability.GaussianReplacement.FiberBlock": 30,
+  "OAI.Probability.GaussianReplacement.Hybrid": 29,
+  "OAI.Probability.LogConcave.Main": 326,
+  "OAI.Probability.MemoryPrecision.Main": 88,
+  "OAI.Probability.PosteriorReplicas.Main": 136,
+  "OAI.Probability.ProjectionMoments.Main": 46,
+  "OAI.Probability.RadialTransition.Main": 103,
+  "OAI.Probability.Subsphere.Main": 25,
+  "OAI.Probability.ThorpCompatibility.Main": 34,
+  "OAI.Probability.ThorpRouting.Main": 170,
+  "OAI.RepresentationTheory.FoulkesHowe.Stabilization": 63,
+  "OAI.RepresentationTheory.Saxl.Main": 38,
+  "OAI.RingTheory.BassTrace.Main": 69,
+  "OAI.RingTheory.DirectFiniteness.FinitelyPresented": 126,
+  "OAI.RingTheory.Tachikawa.Counterexample": 31,
+  "OAI.SetTheory.PartitionPrinciple.Models.Separation": 862,
+  "OAI.Topology.ArtinGroups.Realizations.SalvettiCoverContractible": 602,
+  "OAI.Yamabe.Family": 2687
+ }
+}

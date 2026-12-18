@@ -1,0 +1,41 @@
+# Comparator verdicts (37 configs / 70 theorems)
+
+Format: config | theorems | kernels | verdict
+
+- ComparatorChallenges/AmplitudeDamping.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/ArtinCAT0.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/PadicLogarithms.json | 6 | Lean | Your solution is okay!
+- ComparatorChallenges/ClassicalABC.json | 3 | Lean | Your solution is okay!
+- ComparatorChallenges/ExtendedRiemannHypothesis.json | 3 | Lean | Your solution is okay!
+- ComparatorChallenges/TraceIdealTransportSupport.json | 17 | Lean+nanoda | Your solution is okay!
+- ComparatorChallenges/ArtinParabolicIntersections.json | 4 | Lean+nanoda | Your solution is okay!
+- ComparatorChallenges/CommonBasesFPRAS.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/LogBrunnMinkowski.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/IndependentProducts.json | 4 | Lean | Your solution is okay!
+- ComparatorChallenges/PlaneColoring.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/MidpointLenses.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/DoublingHilbert.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/AbhyankarSathaye.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/CHObstruction.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/OneWayLiveness.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/MatchingEntropy.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/GrahamSpherical.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/TwoWayComplementation.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/ConjugatePoints.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/ForestSpace.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/SurfaceConeCandidateSupport.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/CartierChartCompactnessSupport.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/DeligneDrinfeld.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/BoundedRecovery.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/QACParity.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/GotsmanLinial.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/RegularParity.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/BackwardIntertwiners.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/AsymptoticallyMinimalLittlewood.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/InfiniteMatroid.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/SubsphereCurrent.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/ChoicelessPolynomialTime.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/DaugavetModuli.json | 3 | Lean | Your solution is okay!
+- ComparatorChallenges/EuclideanRamsey.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/CompactBanach.json | 1 | Lean | Your solution is okay!
+- ComparatorChallenges/SingleFold.json | 1 | Lean | Your solution is okay!
