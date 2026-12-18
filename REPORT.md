@@ -12,7 +12,7 @@
 ## 2. Масштаб (измерено)
 
 | Метрика | Значение |
-|---|---|
+| --- | --- |
 | `.lean`-файлов | **212 303** |
 | строк Lean | **37 956 198** |
 | объём исходников | 2,16 ГБ |
@@ -49,7 +49,7 @@
 ## 5. Локальные сборки (Lean 4.34.1, mathlib @ d13f23b7, Windows 10)
 
 | Результат | Модулей | Время | Аксиомы |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `OAI.GAD.main` (ёмкость канала) | 35 | 933 с | propext, Classical.choice, Quot.sound |
 | `OAI.ArtinCAT0.main` | 20 | 757 с | те же |
 | `OAI.NumberTheory.Transcendence.PadicLogarithms.*` | 293 | 227 с* | те же (3 декларации) |
@@ -89,14 +89,16 @@
 ## 9. Comparator: семантическая сверка постановок (сделано локально на Windows)
 
 - Собран `leanprover/comparator` v4.34.0 нашим Lean 4.34.1, с патчем: песочница `landrun` (Linux) заменена на прямой запуск дочерних процессов. Сборка 101 с; `lean4export` — из пина.
-- Прогоны `lake env comparator.exe ComparatorChallenges/<Name>.json`:
-  | Конфиг | Теорем | Результат | Время |
-  |---|---|---|---|
-  | AmplitudeDamping | 1 (`OAI.GAD.main`) | Your solution is okay! | ~2 мин |
-  | ArtinCAT0 | 1 (`OAI.ArtinCAT0.main`) | Your solution is okay! | 89 с |
-  | PadicLogarithms | 6 (`algebraicIndependent_logarithms`, `logarithmRelationIdeal`, `logarithmMeasure`, `fourExponentials`, `leopoldt`, `grossKuzmin_localNormLog`) | Your solution is okay! | 364 с |
-  | ClassicalABC | 3 (`abc`, `abc.variants.lt_constant_mul`, `abc.variants.quality`) | Your solution is okay! | 473 с (сборка решения 507 модулей — 413 с) |
-  | ExtendedRiemannHypothesis | 3 (`riemannHypothesis`, `GRH.generalized_riemann_hypothesis`, `ERH.extended_riemann_hypothesis`) | Your solution is okay! | 766 с (решение 1081 модуль, сборка 477 с) |
+Прогоны `lake env comparator.exe ComparatorChallenges/<Name>.json`:
+
+| Конфиг | Теорем | Время | Вердикт |
+| --- | --- | --- | --- |
+| AmplitudeDamping | 1 | ~2 мин | Your solution is okay! |
+| ArtinCAT0 | 1 | 89 с | Your solution is okay! |
+| PadicLogarithms | 6 | 364 с | Your solution is okay! |
+| ClassicalABC | 3 | 473 с | Your solution is okay! |
+| ExtendedRiemannHypothesis | 3 | 766 с | Your solution is okay! |
+
 - Значит: challenge-формулировки (statement-файлы из `ComparatorChallenges/`) совпадают с типами теорем решений, аксиомы в пределах permitted, ядро Lean приняло экспорт. Это уже не «собралось», а семантическая проверка постановки — то, что в формализациях самое узкое место.
 
 ### Пакет 1 (18.12.2026): 16 конфигов малых замыканий
