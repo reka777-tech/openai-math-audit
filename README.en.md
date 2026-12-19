@@ -79,7 +79,6 @@ Limitations: 37 of 458 configs; only the link "challenge statement = type of the
 README.md / README.en.md   — repository description (RU / EN)
 NOTE.md / NOTE.en.md       — draft notes (RU / EN)
 REPORT.md / REPORT.en.md   — full report (RU / EN)
-REVIEW.md                  — internal reviewer checklist (RU; not for publication)
 data/graph4_res.json       — fan-in top-100, closure sizes of 235 roots, external imports
 data/scan_basic.json       — static scan result (marker counters)
 data/batch_results.jsonl   — raw Comparator batch results

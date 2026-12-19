@@ -77,7 +77,6 @@ TraceIdealTransportSupport, ArtinParabolicIntersections + 30 малых конф
 README.md / README.en.md   — описание репозитория (RU / EN)
 NOTE.md / NOTE.en.md       — черновики заметки (RU / EN)
 REPORT.md / REPORT.en.md   — полный отчёт (RU / EN)
-REVIEW.md                  — внутренний чек-лист рецензента (RU; не для публикации)
 data/graph4_res.json       — fan-in топ-100, размеры замыканий 235 корней, внешние импорты
 data/scan_basic.json       — результат статического скана (счётчики маркеров)
 data/batch_results.jsonl   — сырые результаты Comparator-батчей
