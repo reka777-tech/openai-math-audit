@@ -1,5 +1,7 @@
 # openai-math-audit
 
+*English version: [README.en.md](README.en.md)*
+
 Независимый статический аудит корпуса [openai/math](https://github.com/openai/math) (снимок 15.12.2026)
 и выборочная семантическая перепроверка формализаций через Comparator.
 
@@ -15,12 +17,15 @@
 | объём исходников | 2,16 ГБ |
 | семейств / рукописей (CONTENTS.md) | 380 / 752 |
 | `main_results` в `lean/formalization.yaml` | 293 записи в 235 файлах |
-| comparator-конфигов (JSON в `ComparatorChallenges/`) | 458: 457 в корне + 1 вложенный (`HodgeConjectureCMAbelianVarieties/main.json`); 231 упомянут в `main_results` (230 из корня + вложенный) |
+| comparator-конфигов (JSON в `ComparatorChallenges/`) | 458 |
 | `review:` в манифесте | `unchecked`, `automation: agent` |
 | модулей в графе импортов (OAI + Comparator) | 212 301 |
 | рёбер графа импортов | 501 112 |
 | модулей в замыкании хотя бы одного main_result | 119 635 (56 %) |
 | медиана / максимум размера замыкания | 103 / 33 170 модулей |
+
+458 конфигов = 457 JSON в корне `ComparatorChallenges/` + 1 вложенный (`HodgeConjectureCMAbelianVarieties/main.json`);
+в `main_results` упомянут 231 конфиг (230 из корня + вложенный).
 
 ### Доверие (статический скан всего корпуса)
 
@@ -29,6 +34,7 @@
 - объявленных аксиом — **0** (8 совпадений — слово в комментариях)
 - `sorry`: 463 файла — но в `OAI/` это только слово в комментариях; настоящие `sorry` — в
   `ComparatorChallenges/*.lean` (statement-файлы, так и задумано)
+- `admit`: в `OAI/` — слово в комментариях и одна лемма с именем `admit`, не тактика
 - `partial def`: 75 файлов — метапрограммирование (тактики/реификация), на ядро не влияет
 
 ### Общее ядро (главная находка)
@@ -68,8 +74,10 @@ TraceIdealTransportSupport, ArtinParabolicIntersections + 30 малых конф
 ## Структура
 
 ```
+README.md / README.en.md   — описание репозитория (RU / EN)
 NOTE.md / NOTE.en.md       — черновики заметки (RU / EN)
-REPORT.md                  — полный отчёт (RU)
+REPORT.md / REPORT.en.md   — полный отчёт (RU / EN)
+REVIEW.md                  — внутренний чек-лист рецензента (RU; не для публикации)
 data/graph4_res.json       — fan-in топ-100, размеры замыканий 235 корней, внешние импорты
 data/scan_basic.json       — результат статического скана (счётчики маркеров)
 data/batch_results.jsonl   — сырые результаты Comparator-батчей
@@ -92,4 +100,4 @@ scripts/ready_roots.py     — какие корни уже собраны / ч�
 
 ## Лицензия
 
-Текст отчёта и скрипты — MIT. Корпус openai/math — Apache-2.0 (их); мы его не перепубликуем.
+Текст отчёта и скрипты — MIT (© 2026 KUBIK LAB / ООО «Кубик Лаб»; автор работы — Гера). Корпус openai/math — Apache-2.0 (их); мы его не перепубликуем.
