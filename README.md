@@ -15,7 +15,7 @@
 | объём исходников | 2,16 ГБ |
 | семейств / рукописей (CONTENTS.md) | 380 / 752 |
 | `main_results` в `lean/formalization.yaml` | 293 записи в 235 файлах |
-| comparator-конфигов (`ComparatorChallenges/*.json`) | 457 (231 упомянут в main_results) |
+| comparator-конфигов (JSON в `ComparatorChallenges/`) | 458: 457 в корне + 1 вложенный (`HodgeConjectureCMAbelianVarieties/main.json`); 231 упомянут в `main_results` (230 из корня + вложенный) |
 | `review:` в манифесте | `unchecked`, `automation: agent` |
 | модулей в графе импортов (OAI + Comparator) | 212 301 |
 | рёбер графа импортов | 501 112 |
@@ -52,10 +52,10 @@ ABC ~23 %, e+π ~16 %, ERH ~11 %, Шанюэль ~2,4 %.
 TraceIdealTransportSupport, ArtinParabolicIntersections + 30 малых конфигов (батчи 1–2: от CommonBasesFPRAS
 до ForestSpace, см. verdicts.md).
 
-Ограничения: 37 из 457 конфигов; проверялась только связка «challenge-постановка = тип теоремы решения»
+Ограничения: 37 из 458 конфигов; проверялась только связка «challenge-постановка = тип теоремы решения»
 (Comparator), а не соответствие постановки классическому утверждению. В манифесте — `review: unchecked`;
-705 из 717 challenge-файлов написаны внутри того же репозитория (копирайт внешнего Formal Conjectures
-лишь у 12). Формально проверено ≠ понято.
+из 457 challenge-формулировок (`.lean` в корне `ComparatorChallenges/`) внешний копирайт Formal Conjectures
+у 12, у 445 его нет; всего 717 `.lean` (457 в корне + 260 вложенных), внешний копирайт у 267. Формально проверено ≠ понято.
 
 ## Приоритетные независимые аудиты
 
