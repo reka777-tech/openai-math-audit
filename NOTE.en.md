@@ -39,17 +39,39 @@ We scanned the whole corpus for "trust holes":
 - declared axioms — **0** (8 matches of the word `axiom` are in comments).
 
 So on the "formal cleanliness" level the corpus is tidy. But there is an important gap: **Lean does not check that
-the statement written down is the statement you meant**. That is what Comparator does: it takes a separate
-challenge statement and a separate solution, and compares them mechanically (the type of the theorem, axioms,
-kernel). We ran **37 configs / 70 theorems** — all passed ("Your solution is okay!"), and two configs also
-with an independent Rust kernel (nanoda). Along the way we had to build Comparator on Windows without the Linux
+the statement written down is the statement you meant**. The kernel only sees "this term has this type";
+what that type means and whether it is the theorem we were after is not its call.
+
+### How Comparator closes that gap
+
+In the corpus the statement and the proof live in different files: `ComparatorChallenges/<Name>.lean` holds a
+single statement (often with `sorry`), while the solution module holds the same theorem with a proof. Without
+a separate check they can drift apart: the solution may state a "similar" theorem — with an extra hypothesis, a
+different quantifier, a slightly different definition — and Lean will compile that too.
+
+Comparator puts a mechanical examiner between them. From the config (challenge file, solution file, theorem
+names, `permitted_axioms`) it exports both environments via `lean4export` and checks three things:
+
+- the type of the theorem in the solution is exactly the one stated in the challenge;
+- the proof uses no axioms beyond the permitted ones (`propext`, `Quot.sound`, `Classical.choice`) — that is,
+  no `sorry`, no custom axioms, no `native_decide`;
+- the export is accepted by the Lean kernel (and for two configs also by the independent Rust kernel nanoda).
+
+Only if all three hold: "Your solution is okay!". The framing matters: the challenge (and its imports) is
+trusted, while the solution is the party trying to convince you. The examiner checks the answer against the
+exam paper; whether the paper itself is the right one is not its call.
+
+We ran **37 configs / 70 theorems** this way — all passed ("Your solution is okay!"), and two configs also with
+the independent Rust kernel (nanoda). Along the way we had to build Comparator on Windows without the Linux
 sandbox landrun: in the old comparator (v4.34.0) it is the only Linux-specific part.
 
 An honesty caveat: `lean/formalization.yaml` carries `review: unchecked`. Of the 457 challenge statements
 (`ComparatorChallenges/*.lean`), 445 carry no external Formal Conjectures copyright and 12 do; in total
 `ComparatorChallenges/` contains 717 `.lean` files (457 top-level + 260 nested), of which 267 carry the
-external copyright. "Formally verified" is not the same as "independently understood and confirmed by a
-mathematician".
+external copyright. The gap remains exactly where the machine does not close it: if the statement itself is
+not the classical theorem (wrong function, wrong quantifiers, a missing condition), both sides will agree and
+Comparator will not notice. "Formally verified" is not the same as "independently understood and confirmed
+by a mathematician".
 
 ## The interesting part: where the corpus has a single point of failure
 
