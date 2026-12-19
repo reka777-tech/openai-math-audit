@@ -13,16 +13,16 @@ English version: [REPORT.en.md](REPORT.en.md)
 
 ## 2. Масштаб (измерено)
 
-| Метрика | Значение |
-| --- | --- |
-| `.lean`-файлов | **212 303** |
-| строк Lean | **37 956 198** |
-| объём исходников | 2,16 ГБ |
-| семейств результатов / рукописей | 380 / 752 (CONTENTS.md) |
-| `main_results` в formalization.yaml | 293 записи в 235 файлах |
-| comparator-конфигов (JSON) | 458 (457 в корне + 1 вложенный) |
-| `.lean` в `ComparatorChallenges/` (вкл. вложенные) | 717 (457 в корне + 260 вложенных) |
-| проверка формулировок | `review: status: unchecked`, `automation: agent` |
+| Метрика                                            | Значение                                         |
+| -------------------------------------------------- | ------------------------------------------------ |
+| `.lean`-файлов                                     | **212 303**                                      |
+| строк Lean                                         | **37 956 198**                                   |
+| объём исходников                                   | 2,16 ГБ                                          |
+| семейств результатов / рукописей                   | 380 / 752 (CONTENTS.md)                          |
+| `main_results` в formalization.yaml                | 293 записи в 235 файлах                          |
+| comparator-конфигов (JSON)                         | 458 (457 в корне + 1 вложенный)                  |
+| `.lean` в `ComparatorChallenges/` (вкл. вложенные) | 717 (457 в корне + 260 вложенных)                |
+| проверка формулировок                              | `review: status: unchecked`, `automation: agent` |
 
 458 JSON-конфигов = 457 в корне `ComparatorChallenges/` + вложенный `HodgeConjectureCMAbelianVarieties/main.json`;
 в `formalization.yaml` упомянут 231 конфиг (230 из корня + вложенный `main`), 227 в корне не упомянуты.
@@ -55,11 +55,11 @@ English version: [REPORT.en.md](REPORT.en.md)
 
 ## 5. Локальные сборки (Lean 4.34.1, mathlib @ d13f23b7, Windows 10)
 
-| Результат | Модулей | Время | Аксиомы |
-| --- | --- | --- | --- |
-| `OAI.GAD.main` (ёмкость канала) | 35 | 933 с | propext, Classical.choice, Quot.sound |
-| `OAI.ArtinCAT0.main` | 20 | 757 с | те же |
-| `OAI.NumberTheory.Transcendence.PadicLogarithms.*` | 293 | 227 с* | те же (3 декларации) |
+| Результат                                          | Модулей | Время  | Аксиомы                               |
+| -------------------------------------------------- | ------- | ------ | ------------------------------------- |
+| `OAI.GAD.main` (ёмкость канала)                    | 35      | 933 с  | propext, Classical.choice, Quot.sound |
+| `OAI.ArtinCAT0.main`                               | 20      | 757 с  | те же                                 |
+| `OAI.NumberTheory.Transcendence.PadicLogarithms.*` | 293     | 227 с* | те же (3 декларации)                  |
 
 \* после того как ранее собрались др. модули; включает ядро Tensor.*.
 
@@ -99,13 +99,13 @@ English version: [REPORT.en.md](REPORT.en.md)
 - Собран `leanprover/comparator` v4.34.0 нашим Lean 4.34.1, с патчем: песочница `landrun` (Linux) заменена на прямой запуск дочерних процессов. Сборка 101 с; `lean4export` — из пина.
 Прогоны `lake env comparator.exe ComparatorChallenges/<Name>.json`:
 
-| Конфиг | Теорем | Время | Вердикт |
-| --- | --- | --- | --- |
-| AmplitudeDamping | 1 | ~2 мин | Your solution is okay! |
-| ArtinCAT0 | 1 | 89 с | Your solution is okay! |
-| PadicLogarithms | 6 | 364 с | Your solution is okay! |
-| ClassicalABC | 3 | 473 с | Your solution is okay! |
-| ExtendedRiemannHypothesis | 3 | 766 с | Your solution is okay! |
+| Конфиг                    | Теорем | Время  | Вердикт                |
+| ------------------------- | ------ | ------ | ---------------------- |
+| AmplitudeDamping          | 1      | ~2 мин | Your solution is okay! |
+| ArtinCAT0                 | 1      | 89 с   | Your solution is okay! |
+| PadicLogarithms           | 6      | 364 с  | Your solution is okay! |
+| ClassicalABC              | 3      | 473 с  | Your solution is okay! |
+| ExtendedRiemannHypothesis | 3      | 766 с  | Your solution is okay! |
 
 - Значит: challenge-формулировки (statement-файлы из `ComparatorChallenges/`) совпадают с типами теорем решений, аксиомы в пределах permitted, ядро Lean приняло экспорт. Это уже не «собралось», а семантическая проверка постановки — то, что в формализациях самое узкое место.
 

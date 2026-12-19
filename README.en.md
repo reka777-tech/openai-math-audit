@@ -10,19 +10,19 @@ is fragile) plus a mass batch of Comparator runs on a Windows machine.
 
 ## What was counted (numbers)
 
-| Metric | Value |
-| --- | --- |
-| `.lean` files in `lean/` | 212,303 |
-| Lean lines | 37,956,198 |
-| source size | 2.16 GB |
-| families / manuscripts (CONTENTS.md) | 380 / 752 |
-| `main_results` in `lean/formalization.yaml` | 293 entries in 235 files |
-| comparator configs (JSON in `ComparatorChallenges/`) | 458 |
-| `review:` in the manifest | `unchecked`, `automation: agent` |
-| modules in the import graph (OAI + Comparator) | 212,301 |
-| import graph edges | 501,112 |
-| modules in the closure of at least one main_result | 119,635 (56 %) |
-| median / maximum closure size | 103 / 33,170 modules |
+| Metric                                               | Value                            |
+| ---------------------------------------------------- | -------------------------------- |
+| `.lean` files in `lean/`                             | 212,303                          |
+| Lean lines                                           | 37,956,198                       |
+| source size                                          | 2.16 GB                          |
+| families / manuscripts (CONTENTS.md)                 | 380 / 752                        |
+| `main_results` in `lean/formalization.yaml`          | 293 entries in 235 files         |
+| comparator configs (JSON in `ComparatorChallenges/`) | 458                              |
+| `review:` in the manifest                            | `unchecked`, `automation: agent` |
+| modules in the import graph (OAI + Comparator)       | 212,301                          |
+| import graph edges                                   | 501,112                          |
+| modules in the closure of at least one main_result   | 119,635 (56 %)                   |
+| median / maximum closure size                        | 103 / 33,170 modules             |
 
 458 configs = 457 JSON files at the top level of `ComparatorChallenges/` + 1 nested
 (`HodgeConjectureCMAbelianVarieties/main.json`); 231 configs are mentioned in `main_results`

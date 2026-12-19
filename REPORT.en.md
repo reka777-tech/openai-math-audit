@@ -13,16 +13,16 @@ Russian version: [REPORT.md](REPORT.md)
 
 ## 2. Scale (measured)
 
-| Metric | Value |
-| --- | --- |
-| `.lean` files | **212,303** |
-| Lean lines | **37,956,198** |
-| source size | 2.16 GB |
-| result families / manuscripts | 380 / 752 (CONTENTS.md) |
-| `main_results` in formalization.yaml | 293 entries in 235 files |
-| comparator configs (JSON) | 458 (457 top-level + 1 nested) |
-| `.lean` in `ComparatorChallenges/` (incl. nested) | 717 (457 top-level + 260 nested) |
-| statement review | `review: status: unchecked`, `automation: agent` |
+| Metric                                            | Value                                            |
+| ------------------------------------------------- | ------------------------------------------------ |
+| `.lean` files                                     | **212,303**                                      |
+| Lean lines                                        | **37,956,198**                                   |
+| source size                                       | 2.16 GB                                          |
+| result families / manuscripts                     | 380 / 752 (CONTENTS.md)                          |
+| `main_results` in formalization.yaml              | 293 entries in 235 files                         |
+| comparator configs (JSON)                         | 458 (457 top-level + 1 nested)                   |
+| `.lean` in `ComparatorChallenges/` (incl. nested) | 717 (457 top-level + 260 nested)                 |
+| statement review                                  | `review: status: unchecked`, `automation: agent` |
 
 458 JSON configs = 457 at the top level of `ComparatorChallenges/` + the nested `HodgeConjectureCMAbelianVarieties/main.json`;
 `formalization.yaml` mentions 231 configs (230 top-level + the nested `main`), 227 top-level ones are not mentioned.
@@ -55,11 +55,11 @@ In total `ComparatorChallenges/` has 717 `.lean` files (457 top-level + 260 nest
 
 ## 5. Local builds (Lean 4.34.1, mathlib @ d13f23b7, Windows 10)
 
-| Result | Modules | Time | Axioms |
-| --- | --- | --- | --- |
-| `OAI.GAD.main` (channel capacity) | 35 | 933 s | propext, Classical.choice, Quot.sound |
-| `OAI.ArtinCAT0.main` | 20 | 757 s | the same |
-| `OAI.NumberTheory.Transcendence.PadicLogarithms.*` | 293 | 227 s* | the same (3 declarations) |
+| Result                                             | Modules | Time   | Axioms                                |
+| -------------------------------------------------- | ------- | ------ | ------------------------------------- |
+| `OAI.GAD.main` (channel capacity)                  | 35      | 933 s  | propext, Classical.choice, Quot.sound |
+| `OAI.ArtinCAT0.main`                               | 20      | 757 s  | the same                              |
+| `OAI.NumberTheory.Transcendence.PadicLogarithms.*` | 293     | 227 s* | the same (3 declarations)             |
 
 \* after other modules had been built earlier; includes the Tensor.* core.
 
@@ -99,13 +99,13 @@ In total `ComparatorChallenges/` has 717 `.lean` files (457 top-level + 260 nest
 - Built `leanprover/comparator` v4.34.0 with our Lean 4.34.1, with a patch: the `landrun` sandbox (Linux) is replaced by direct execution of child processes. Build 101 s; `lean4export` — from the pin.
 Runs of `lake env comparator.exe ComparatorChallenges/<Name>.json`:
 
-| Config | Theorems | Time | Verdict |
-| --- | --- | --- | --- |
-| AmplitudeDamping | 1 | ~2 min | Your solution is okay! |
-| ArtinCAT0 | 1 | 89 s | Your solution is okay! |
-| PadicLogarithms | 6 | 364 s | Your solution is okay! |
-| ClassicalABC | 3 | 473 s | Your solution is okay! |
-| ExtendedRiemannHypothesis | 3 | 766 s | Your solution is okay! |
+| Config                    | Theorems | Time   | Verdict                |
+| ------------------------- | -------- | ------ | ---------------------- |
+| AmplitudeDamping          | 1        | ~2 min | Your solution is okay! |
+| ArtinCAT0                 | 1        | 89 s   | Your solution is okay! |
+| PadicLogarithms           | 6        | 364 s  | Your solution is okay! |
+| ClassicalABC              | 3        | 473 s  | Your solution is okay! |
+| ExtendedRiemannHypothesis | 3        | 766 s  | Your solution is okay! |
 
 - Meaning: the challenge statements (statement files from `ComparatorChallenges/`) match the types of the solution theorems, the axioms are within the permitted set, the Lean kernel accepted the export. This is no longer "it compiles" but a semantic check of the statement — the narrowest spot in formalizations.
 
