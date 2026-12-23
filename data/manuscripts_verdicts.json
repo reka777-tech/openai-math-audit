@@ -1,0 +1,1192 @@
+[
+ {
+  "doc": "328",
+  "paper": "Fixed-Points-of-Nonexpansive-Maps-in-Reflexive-Banach-Spaces",
+  "config": "ReflexiveFixedPoints",
+  "decl": "OAI.ReflexiveFixedPoints.exists_fixedPoint_of_canonicallyReflexive",
+  "verdict": "соответствует",
+  "note": "Thm: real reflexive Banach + C nonempty closed bounded convex + nonexpansive ⇒ fixed point; Lean: CanonicallyReflexive X (= reflexive для банаховых), те же условия",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "075",
+  "paper": "Almost-everywhere-Fourier-convergence-in-L-log-L",
+  "config": "FourierLLogL",
+  "decl": "OAI.FourierLLogL.paperMain",
+  "verdict": "соответствует",
+  "note": "L log L ⇒ a.e. сходимость симметричных сумм по полной последовательности; Lean: Integrable |f|·log(2+|f|), ∃ E меры 0, Tendsto ∑_{k=-N}^{N} f̂(k)e^{ikx} → f(x)",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "290",
+  "paper": "Bounded-recovery-for-modular-spectral-averages",
+  "config": "BoundedRecovery",
+  "decl": "OAI.BoundedRecovery.bounded_recovery",
+  "verdict": "соответствует",
+  "note": "Lean = Thm 3 (bounded recovery, 4δ); приложение из абстракта (бицентрайзер type III1) в конфиг не входит",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "081",
+  "paper": "Riesz-transforms-and-uniform-rectifiability-in-higher-codimension",
+  "config": "RieszQuantitative",
+  "decl": "OAI.RieszRectifiability.quantitative_higher_codimension_riesz_rectifiability",
+  "verdict": "соответствует",
+  "note": "d≥4, 2≤n≤d−2; AD + равномерная L2-оценка усечённых Riesz-преобразований ⇒ big pieces Lipschitz images (θ, M только от d,n,C_AD,C_R); QuantitativeFullStatement",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "173",
+  "paper": "A-proof-of-Seymours-second-neighborhood-conjecture",
+  "config": "SeymourSecondNeighborhood",
+  "decl": "OAI.SeymourSecondNeighborhood.exists_goodVertex",
+  "verdict": "соответствует",
+  "note": "∃ v: |N1+(v)| ≤ |N2+(v)|; Lean: IsOriented r → ∃ v, GoodVertex r v (GoodVertex := card firstNeighbors ≤ card secondNeighbors)",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "212",
+  "paper": "Strict-convexity-and-differentiability-of-the-planar-exponential-first-passage-limit-shape",
+  "config": "GammaPassage; PlanarFirstPassage",
+  "decl": "OAI.GammaFPP.gamma_differentiability; OAI.PlanarFPP.manuscriptMain",
+  "verdict": "ослаблено",
+  "note": "статья Thm 1: строгая выпуклость + дифференцируемость + C1-граница; Lean (обе постановки): дифференцируемость, единственная опорная гиперплоскость, C1-граница; строгая выпуклость явно вне Lean (docs 212: «Strict convexity is outside these selected differentiability statements»)",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "296",
+  "paper": "Relative-generation-and-the-generator-problem-for-finite-factors",
+  "config": "FactorGeneration; RelativeGeneration",
+  "decl": "OAI.Generator.single_generation_of_II1_separable_predual; OAI.RelativeGeneration.main_theorem",
+  "verdict": "соответствует",
+  "note": "Thm 2 (порождается одним оператором, separable predual) + Thm 1 (relative generation: плотное G_δ унитариев); обе постановки",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "176",
+  "paper": "The-second-Kahn-Kalai-conjecture",
+  "config": "SecondKahnKalai",
+  "decl": "OAI.LeanBlast.SecondKahnKalai.secondKahnKalaiBounds",
+  "verdict": "соответствует",
+  "note": "Thm 1: pc ≤ min{1, 2048e^50 pE (1+log2 h)} и ≤ 6144e^50 pE log2 n; SecondKahnKalaiBounds — дословно",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "144",
+  "paper": "A-smooth-three-torus-diffeomorphism-with-simple-Lebesgue-spectrum",
+  "config": "ThreeTorus",
+  "decl": "OAI.ThreeTorus.simple_lebesgue_spectrum",
+  "verdict": "соответствует",
+  "note": "MainConclusion: C∞-диффео T объёма-сохраняющий; ∃ вещественный f, итерации {f∘T^n} — ортонормированный базис L²_0; эргодичность; эквивалентность умножению на координату",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "298",
+  "paper": "A-finite-entropy-separation-of-microstates-and-nonmicrostates-free-entropy",
+  "config": "FiniteEntropySeparation",
+  "decl": "OAI.FiniteEntropySeparation.main",
+  "verdict": "соответствует",
+  "note": "∃ n≥2, самосопряжённый тупл X: −∞<χ(X)≤χ*(X)−1/2<∞ (FreeStandardNoise; EReal)",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "192",
+  "paper": "Unbounded-Violations-of-the-Square-Root-Degree-Bound",
+  "config": "SquareRootDegree",
+  "decl": "OAI.SquareRootDegree.main",
+  "verdict": "соответствует",
+  "note": "SignedViolations ∧ ¬BddAbove AbsoluteRatios: ∀C>0 ∃f неконстантная: Σ f̂({i}) > C√deg f и sup бесконечен",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "384",
+  "paper": "The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions",
+  "config": "ExtendedRiemannHypothesis; HeckeArtin",
+  "decl": "OAI.NumberTheory.ERH.extended_riemann_hypothesis (+ RH, GRH); exists_heckeLFunction, exists_artinLFunction",
+  "verdict": "соответствует",
+  "note": "ExtendedRiemannHypothesis K := все нули ζ_K в 0<Re<1 имеют Re=1/2; совпадает с Thm 1",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "009",
+  "paper": "The-Bogomolov-Pop-reconstruction-theorem",
+  "config": "BogomolovPopInjectivity",
+  "decl": "OAI.BogomolovPop.main_graph_injective",
+  "verdict": "ослаблено",
+  "note": "статья Thm 1: Φ_{K,L} — биекция; Lean: только инъективность (main_graph_injective, единственная теорема конфига); сюръективность/биекция не формализованы (docs 009: «proves injectivity»)",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "327",
+  "paper": "Nontrivial-Markov-Type-Forces-Superreflexivity",
+  "config": "MarkovType",
+  "decl": "OAI.MarkovSuperreflexivity.hasNontrivialMarkovType_iff_hasEquivalentUCNorm",
+  "verdict": "соответствует",
+  "note": "Thm 1: Марков тип p>1 ⇒ суперрефлексивность; Lean: ⟺ эквивалентная равномерно выпуклая норма (эквивалентно, + равномерно гладкая)",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "114",
+  "paper": "Approximate-counting-of-common-bases-of-two-matroids",
+  "config": "CommonBasesFPRAS",
+  "decl": "OAI.common_bases_fpras",
+  "verdict": "соответствует",
+  "note": "MainTheorem = FPRAS: полиномиальные oracle calls и bit operations, (1±ε) с вероятн. ≥1−δ, Z=0→0",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "291",
+  "paper": "Tracial-projection-methods-and-uniform-property-Gamma",
+  "config": "UniformGamma",
+  "decl": "OAI.ComparatorModel.CurrentMain.main",
+  "verdict": "соответствует",
+  "note": "Statement: A простая сепарабельная бескон. ядерная stably finite с трассами; real rank zero у равномерного ультрапроизведения ⇒ UniformPropertyGammaAt A U для любого свободного ультрафильтра (Thm 1)",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "015",
+  "paper": "Equidistribution-of-Prime-Degree-Torus-Packets-with-Arbitrary-Local-Type",
+  "config": "DukePrimeDegree",
+  "decl": "OAI.DukePrimeDegree.prime_degree_packet_measure_equidistribution_unconditional",
+  "verdict": "соответствует",
+  "note": "для простого d+1≥5, totally real полей, D(M_i)→∞: packetMeasure → слабо к Haar-вероятностной мере, tightness (нет утечки массы); совпадает с Thm 1",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "180",
+  "paper": "Paired-states-and-Hamiltonian-cycles-in-cubic-bipartite-planar-graphs",
+  "config": "BarnetteHamiltonian",
+  "decl": "OAI.Barnette.main",
+  "verdict": "соответствует",
+  "note": "MainStatement: регулярный степени 3, двудольный, планарный, 3-вершинно-связный ⇒ HasHamiltonianCycle",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "148",
+  "paper": "The-entropy-rate-dimension-formula-for-self-similar-measures-on-the-line",
+  "config": "SelfSimilar; SelfSimilarCorollaries",
+  "decl": "OAI.EntropyRateDimension.entropy_rate_dimension (+ Extensions)",
+  "verdict": "соответствует",
+  "note": "lowerHausdorffDimension μ = min 1 (entropyRate/lyapunov); без separation, exact overlaps допускаются; совпадает с Thm 1; статья сама определяет dim_H ν := inf{dim_H E: ν(E)>0} (introduction.tex L50-53) — то же, что lowerHausdorffDimension в Lean",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "121",
+  "paper": "An-Almost-Linear-Approximation-Scheme-for-Edit-Distance",
+  "config": "EditApproximation",
+  "decl": "OAI.EditApproximation.almostLinearEditDistanceRawBand",
+  "verdict": "соответствует",
+  "note": "вероятн. ≥2/3 оценки в [ED, (1+ε)ED], equal→0 на каждом исходе, E[work] ≤ (N+2)^{1+η} для фикс. η>0 и символов ≤ (N+2)^C, полиномиальная память",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "256",
+  "paper": "The-Kervaire-Theorem-for-Groups",
+  "config": "Kervaire",
+  "decl": "OAI.Kervaire.coefficient_injective",
+  "verdict": "соответствует",
+  "note": "Thm 1: A → (A*⟨t⟩)/⟨⟨w⟩⟩_H инъективно для унимодулярного w; Lean: Unimodular w → Injective (coefficientMap w)",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "294",
+  "paper": "A-counterexample-to-Kaplanskys-quasitrace-conjecture",
+  "config": "KaplanskyQuasitrace; KaplanskyStableFiniteness",
+  "decl": "OAI.Kaplansky.kaplansky_quasitrace_counterexample; OAI.KaplanskyConsequences.stable_finiteness_bundle",
+  "verdict": "соответствует",
+  "note": "MainTarget: сепарабельная C*-алгебра с нормированной 2-квазитрассой и сжатия a,b: Re(τ(a+b)−τa−τb) ≥ 1/144 для всех нормированных 2-квазитрасс (Thm 1); бандл — следствия",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "155",
+  "paper": "A-translational-tile-with-no-fully-periodic-tiling-in-dimension-three",
+  "config": "PeriodicTilingThree",
+  "decl": "OAI.PeriodicTilingThree.periodic_tiling_counterexample_and_minimality",
+  "verdict": "соответствует",
+  "note": "∃ конечный тайл T⊂Z³, тайлит, но нет fully periodic дополнения; утолщение AE-тайлит R³ без полностью периодического тайлинга; размерность 3 — минимальная (Thm 1 + минимальность)",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "145",
+  "paper": "Rokhlins-multiple-mixing-problem-for-one-transformation",
+  "config": "Rokhlin",
+  "decl": "OAI.Rokhlin.mixing_all_finite_orders",
+  "verdict": "соответствует",
+  "note": "T обратимо, сохраняет вероятностную меру, IsMixing ⇒ ∀k≥3 MixingOfOrder μ T k; совпадает с Thm 1",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "118",
+  "paper": "Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing",
+  "config": "BinPackingGap",
+  "decl": "OAI.BinPackingGap.main_results",
+  "verdict": "соответствует",
+  "note": "Thm 1: ∀c ∃I,B: 5B предметов, размеры в (1/6,1), individualLP=typeLP=B, OPT>B+c; Thm 2: NP-hard для фикс. c; (+ абсолютный аддитивный алгоритм ⟺ P=NP)",
+  "batch": "25",
+  "source": "seed-json"
+ },
+ {
+  "doc": "028",
+  "paper": "Bounded-Step-Walks-on-Gaussian-Primes",
+  "config": "GaussianMoat",
+  "decl": "OAI.GaussianMoat.fullMain",
+  "verdict": "соответствует",
+  "note": "MainEndpoint (нет бесконечной инъективной прогулки по различным гауссовым простым с шагом ≤ D) ∧ UniformEndpoint (размер компоненты ≤ B(D) для всех стартов, вкл. оси) — Thm 1",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "066",
+  "paper": "Uniform-Cartier-sections-for-Fano-type-contractions",
+  "config": "CartierChartCompactnessSupport",
+  "decl": "OAI.CartierSections.isCompact_closedChartFieldRetraction_cone",
+  "verdict": "ослаблено",
+  "note": "Lean — локальная лемма компактности (chart-field retractions), не основной Cartier-результат; docs 066 прямо: «does not construct a Cartier divisor … required by the paper's uniform Cartier-section theorem»",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "277",
+  "paper": "Threshold-parallel-repetition-for-finite-dimensional-entangled-games",
+  "config": "EntangledGames",
+  "decl": "OAI.ThresholdParallelRepetition.threshold_parallel_repetition",
+  "verdict": "ослаблено",
+  "note": "abstract: rate δ⁵/(1+log(|A||B|)); Lean: δ¹³/(1+log((a+1)(b+1))) — тот же вид, слабее на δ⁸ (docs пишет δ¹³)",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "358",
+  "paper": "A-Three-Manifold-Without-Conjugate-Points-and-Without-a-Nonpositively-Curved-Metric",
+  "config": "ConjugatePoints",
+  "decl": "OAI.ThreeManifold.main_theorem",
+  "verdict": "соответствует",
+  "note": "MainStatement: замкнутое связное ориентируемое гладкое 3-многообразие с метрикой без сопряжённых точек и без метрики с непологительной секционной кривизной ≤0 — Thm 1",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "058",
+  "paper": "Symmetry-of-semialgebraic-bounded-domains-with-compact-quotient",
+  "config": "SymmetricDomains",
+  "decl": "OAI.Release061.main",
+  "verdict": "соответствует",
+  "note": "U semialgebraic bounded open in complex affine variety, proper discontinuous cocompact biholomorphic action ⇒ IsSmooth U ∧ biholomorphic to bounded symmetric domain — Thm 1",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "161",
+  "paper": "A-counterexample-to-Sidorenkos-conjecture",
+  "config": "SidorenkoCounterexample",
+  "decl": "OAI.SidorenkoCounterexample.main",
+  "verdict": "соответствует",
+  "note": "∃ host: homDensity H host < edgeDensity(host)^66 для фиксированного графа H (35 вершин, 66 рёбер) — Thm 1; следствие про forcing — вне (docs)",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "168",
+  "paper": "Combinatorial-Invariance-of-Kazhdan-Lusztig-Polynomials",
+  "config": "KLInvariance",
+  "decl": "OAI.KLInvariance.combinatorial_invariance",
+  "verdict": "соответствует",
+  "note": "order-изоморфизм интервалов Брюа в произвольных системах Кокстера ⇒ равенство равнопараметрических KL-полиномов — Thm 1",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "106",
+  "paper": "Hardness-of-finding-large-independent-sets-in-three-colorable-graphs",
+  "config": "IndependentSets",
+  "decl": "OAI.LargeIndependentSets.mainTheoremReal",
+  "verdict": "соответствует",
+  "note": "∀δ∈(0,1/3): Nonempty (RealGraphReduction δ) — 3SAT → граф: SAT ⇒ 3-раскрашиваемый, ¬SAT ⇒ α < δ|V| — Thm 1",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "032",
+  "paper": "The-rational-Hodge-conjecture-for-CM-abelian-varieties",
+  "config": "HodgeConjectureCMAbelianVarieties/main",
+  "decl": "HodgeCM.hodge_conjecture_for_cm_abelian_varieties",
+  "verdict": "соответствует",
+  "note": "X гладкая интегральная проективная групповая схема над ℂ (CM) ⇒ Hdg^p(X;ℚ) ≤ algebraicCycleClassSpan X p — Thm 1; следствия (Tate, Hodge standard) — вне (docs)",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "143",
+  "paper": "two-limit-cycles-for-quintic-lienard-systems",
+  "config": "QuinticLienard",
+  "decl": "OAI.QuinticLienard.main",
+  "verdict": "соответствует",
+  "note": "(∀ F, deg F ≤ 5 → #{limit cycles} ≤ 2) ∧ (∃ F: =2) — Thm 1",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "183",
+  "paper": "A-power-saving-for-planar-halving-lines",
+  "config": "HalvingLines",
+  "decl": "OAI.PlanarHalving.power_bounds",
+  "verdict": "соответствует",
+  "note": "∃ε>0,C,n₀: ∀ чётных n≥n₀, GeneralPosition P: halvingCount ≤ C n^{4/3−ε} ∧ switchCount ≤ C n^{4/3−ε} — Thm 1–2",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "317",
+  "paper": "Thomason-Model-Structures-in-Every-Strict-Higher-Dimension",
+  "config": "ThomasonModelStructures",
+  "decl": "OAI.Thomason.main; OAI.Thomason.nerveDetection_allDimensions",
+  "verdict": "соответствует",
+  "note": "FullMain (модельная структура на nCat для всех 1≤n≤∞, Quillen-эквивалентность) + детекция слабых эквивалентностей nerve — Thm 1/3 (docs scope)",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "330",
+  "paper": "Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space",
+  "config": "DiscreteLipschitzFree; RealL1Renorming",
+  "decl": "OAI.DiscreteFree.source_endpoints; OAI.DiscreteFree.real_l1_quantitative_renorming",
+  "verdict": "соответствует",
+  "note": "BlockStatement ∧ MainStatement: счётное метрическое пространство с d≥1 у различных точек, Lipschitz-free имеет AP, но не BAP (Thm 1); + количественная ренормировка ℓ1 (Thm 3)",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "156",
+  "paper": "A-nine-dimensional-counterexample-to-Borsuks-covering-assertion",
+  "config": "BorsukNine",
+  "decl": "OAI.BorsukNine.main_theorem",
+  "verdict": "соответствует",
+  "note": "IsCompact projectorSet ∧ ⊆ traceOneSymmetric ∧ diam = √2 ∧ ¬ HasTenSmallCover — Thm 1",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "095",
+  "paper": "A-Nonspectrahedral-Hyperbolicity-Cone",
+  "config": "HyperbolicCones",
+  "decl": "OAI.Paper256.main_result",
+  "verdict": "соответствует",
+  "note": "finrank=23, IsHomogeneous 20, hyperbolic (все корни linePolynomial вещественны), конус не spectrahedral ни при каком N; оговорка: в abstract статьи «степени 16» (в тексте есть приведённый q степени 16), в Thm 1 и Lean — p степени 20",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "119",
+  "paper": "Sharp-binary-information-contraction-on-the-discrete-cube",
+  "config": "CourtadeKumar; SoftChannel204",
+  "decl": "OAI.LeanBlast.CourtadeKumar.courtadeKumarAndAttainment; OAI.SoftChannel204.fullMain",
+  "verdict": "соответствует",
+  "note": "FullStatement/FullMain: острая контракция I(T_ρ u) ≤ ψ(|ρ|ψ⁻¹(I(u))) и достижимость координатой; Boolean-уточнение и mean-dependent неравенство (docs scope)",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "323",
+  "paper": "Relative-independence-of-the-separable-quotient-problem",
+  "config": "SeparableQuotientNegative",
+  "decl": "OAI.SeparableQuotient.negative_main",
+  "verdict": "ослаблено",
+  "note": "(hCH : CH) : ¬ SQ ℝ ∧ ¬ SQ ℂ — только отрицательное направление; положительное (real-valued measurable ⇒ SQ) и полная независимость — вне (docs: «outside the selected statement»)",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "272",
+  "paper": "Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten",
+  "config": "DimensionTenChannel; DimensionTenPair",
+  "decl": "OAI.DimensionTen.exists_channel_fin21; OAI.DimensionTen.main_pair",
+  "verdict": "ослаблено",
+  "note": "Lean = следствия (PPT-композиции на 10×10 и 21×21 — Thm 2–3); основной zero-distillable-secret-key результат — вне (docs: «outside these two selected Comparator statements»)",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "013",
+  "paper": "the-additive-indecomposability-of-the-primes",
+  "config": "OstmannComplete; OstmannPrimes",
+  "decl": "OAI.Ostmann.main",
+  "verdict": "соответствует",
+  "note": "∀ A B nontrivial: (A+B) ∆ Primes бесконечно — Thm 1 (+ inverseGoldbach, twoInfiniteSummandsImpossible — Thm 2)",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "249",
+  "paper": "A-finitely-generated-counterexample-to-the-Eilenberg-Ganea-conjecture",
+  "config": "EilenbergGanea",
+  "decl": "OAI.EilenbergGanea.source_main",
+  "verdict": "соответствует",
+  "note": "FG ∧ ResiduallyFinite SourceGroup ∧ cdim = 2 ∧ HasClassifyingSpace 3 ∧ ¬ HasClassifyingSpace 2 (любой размерности) — Thm 1",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "353",
+  "paper": "The-affine-Bernstein-theorem-in-dimensions-three-through-nine",
+  "config": "AffineBernstein",
+  "decl": "OAI.AffineBernstein.affine_bernstein",
+  "verdict": "соответствует",
+  "note": "3≤n≤9, Ω nonempty open convex, u C∞, PosDef Hessian, AffineMaximalOn, EuclideanGraphComplete ⇒ Ω=univ ∧ квадратичная форма + аффин. + граф = аффинный образ параболоида — Thm 1",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "186",
+  "paper": "A-Sharp-Threshold-Bound-for-Monotone-Graph-Properties",
+  "config": "SharpThreshold",
+  "decl": "OAI.Problem313.sharp_threshold_width",
+  "verdict": "соответствует",
+  "note": "VertexInvariant, Increasing, Nontrivial: graphQuantile(1−ε) − graphQuantile(ε) ≤ 2^19/(log n)² · log(1/(2ε)) — Thm 1",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "137",
+  "paper": "Simulating-One-Tape-Time-in-Two-Fifths-Power-Space",
+  "config": "OneTapeSpace",
+  "decl": "OAI.Fifths.Single.capped; OAI.Fifths.Single.unknown",
+  "verdict": "соответствует",
+  "note": "cap T: симулятор по T за O(T^{2/5}·(log T)^e) рабочей памяти; второй симулятор по t — то же (Thm 1)",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "374",
+  "paper": "Sharp-One-Third-Stability-of-Brenier-Maps",
+  "config": "Brenier",
+  "decl": "OAI.Problem358.one_third_stability; one_third_exponent_is_sharp",
+  "verdict": "соответствует",
+  "note": "d≥2, source compact convex nonempty interior, container compact ⇒ ∃C(K,Y): L²-расстояние отображений ≤ C·W₂^{1/3}; + оптимальность показателя (три атома) — Thm 1",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "132",
+  "paper": "A-superquadratic-separation-between-sensitivity-and-block-sensitivity",
+  "config": "SensitivitySeparation",
+  "decl": "OAI.Paper320.quantitative_separation",
+  "verdict": "соответствует",
+  "note": "∀d≥1: ∃ неконстантная f: bs(f)/s(f)² ≥ 2^d/(4(d+2)²) — Thm 1",
+  "batch": "25b",
+  "source": "seed-json"
+ },
+ {
+  "doc": "369",
+  "paper": "Strict-hot-spots-and-absence-of-interior-critical-points",
+  "config": "HotSpots",
+  "decl": "OAI.StrictHotSpots.main_theorem",
+  "verdict": "соответствует",
+  "note": "AdmissibleDomain Ω, u в первом положительном неймановском пространстве, ≠0 ⇒ MainConclusion (∇u≠0 в Ω; max/min на границе) — Thm 1",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "172",
+  "paper": "A-classification-of-finite-Euclidean-Ramsey-configurations",
+  "config": "EuclideanRamsey (+Circle, Nine, Quadratic, Spherical, Transitive, GrahamSpherical)",
+  "decl": "OAI.EuclideanRamsey.classification",
+  "verdict": "соответствует",
+  "note": "Ramsey a ↔ FieldCriterion a (тензорное условие) — Thm 1; + ≤5 точек на окружности (EuclideanRamseyCircle), 9-контрпример (Nine), сферические/транзитивные следствия — другие конфиги",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "097",
+  "paper": "The-Euclidean-Steinitz-Bergstrom-theorem",
+  "config": "SteinitzBergstrom",
+  "decl": "OAI.EuclideanSteinitzBergstrom.main",
+  "verdict": "соответствует",
+  "note": "∃ C: SignedPrefixBound C ∧ OrderingPrefixBound C — Thm 1–2",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "187",
+  "paper": "Snaky-in-21-Maker-moves",
+  "config": "SnakyCertificate; SnakyConditional; SnakyTwentyOne",
+  "decl": "OAI.SnakyPrototype.snaky_winning_strategy_21_with_legal_states",
+  "verdict": "соответствует",
+  "note": "легальная стратегия на 21 ход (бесконечная доска) — Thm 1; + 35-ходовая (SnakyConditional); оговорка: 17×17/251-клеточное ограничение не входит (docs)",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "362",
+  "paper": "Global-classical-solutions-of-the-three-dimensional-relativistic-Vlasov-Maxwell-system",
+  "config": "VlasovMaxwell",
+  "decl": "OAI.RVM.global_classical_solution",
+  "verdict": "соответствует",
+  "note": "∃ глобальное классическое решение; SmoothOnFiniteHorizons; единственность среди классических — Thm 1",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "210",
+  "paper": "Quadratic-Stabilization-of-the-Canonical-Foulkes-Howe-Map",
+  "config": "FoulkesHowe",
+  "decl": "OAI.Problem346.canonical_foulkes_howe_surjective",
+  "verdict": "соответствует",
+  "note": "∀V фин.разм. ℂ, a≥2, b≥a(a−1): ∃ единственный Foulkes–Howe μ, сюръективен — Thm 1",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "215",
+  "paper": "Exponential-decay-in-two-dimensional-classical-On-models",
+  "config": "ClassicalON",
+  "decl": "OAI.ClassicalON.main",
+  "verdict": "соответствует",
+  "note": "ExponentialDecay: ∀n≥3, ∀β>0: |<σx·σy>| ≤ A e^{−m|x−y|} на конечных подграфах (docs: бесконечный объём и O(4)-щель не входят)",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "085",
+  "paper": "An-Endpoint-Gradient-Bound-for-the-Centered-Disk-Maximal-Operator",
+  "config": "DiskMaximal; SignedFiniteBand",
+  "decl": "OAI.CenteredDiskEndpoint.main_endpoint; OAI.SignedDisk.CenteredDiskEndpoint.main_signed_finite_band",
+  "verdict": "соответствует",
+  "note": "EndpointStatement: ∥∇Mf∥₁ ≤ C∥∇f∥₁ для W^{1,1}(ℝ²) — Thm 1; + ранняя signed finite-band оценка",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "247",
+  "paper": "An-infinite-finitely-presented-periodic-group",
+  "config": "PeriodicGroup",
+  "decl": "OAI.SourceBurnside.thm_main",
+  "verdict": "соответствует",
+  "note": "MainStatement ∧ BurnsideStatement: бесконечная конечно представленная периодическая группа — Thm 1; алгебраические следствия — вне (docs)",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "177",
+  "paper": "Bounded-degree-coboundary-expanders-in-every-dimension",
+  "config": "CoboundaryExpanders",
+  "decl": "OAI.CoboundaryExpanders.main",
+  "verdict": "соответствует",
+  "note": "MainStatement: ∀d≥3 конечные чистые связные d-комплексы с ограниченной степенью и равномерным кограничным расширением — Thm 1",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "047",
+  "paper": "An-explicit-failure-of-complex-affine-space-cancellation",
+  "config": "ComplexCancellation",
+  "decl": "OAI.ComplexCancellation.main",
+  "verdict": "соответствует",
+  "note": "MainStatement: A[w] ≅ ℂ[x₁..x₅], A ≄ ℂ[x₁..x₄], dim 4 — Thm 1; stable-coordinate/line-bundle следствия — вне (docs)",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "312",
+  "paper": "The-Grothendieck-homotopy-hypothesis-via-elementary-expansions",
+  "config": "GrothendieckElementaryExpansion",
+  "decl": "OAI.Grothendieck.elementary_expansion",
+  "verdict": "ослаблено",
+  "note": "Lean — элементарное расширение (слабая эквивалентность при приклейке (n+1)-диска, Thm 1); сама гипотеза Гротендика и сравнение с пространствами — вне (docs)",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "251",
+  "paper": "Unitarizability-Implies-Amenability-for-Countable-Groups",
+  "config": "Dixmier; DixmierAllDiscrete",
+  "decl": "OAI.Dixmier.main_theorem_all_universes; current_main_theorem",
+  "verdict": "соответствует",
+  "note": "MainTheorem: аменабельность ⟺ унитаризуемость для всех дискретных групп; для неаменабельных — представление ‖π‖ ≤ 1+ε — Thm 1",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "094",
+  "paper": "Subpolynomial-dimension-reduction-in-Lp",
+  "config": "SubpolynomialLp",
+  "decl": "OAI.SubpolynomialLp.source_main",
+  "verdict": "соответствует",
+  "note": "границы d_p(n,D) между log n/log(1+2D) и exp(C (log n)^γ(p)); при D=1 — [ (n−1)/4 ]² ≤ d ≤ C(n,2); предел log d/log n — Thm 1",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "152",
+  "paper": "A-finite-entropy-system-without-a-smooth-positive-volume-model",
+  "config": "SmoothObstruction",
+  "decl": "OAI.SmoothObstruction.main",
+  "verdict": "ослаблено",
+  "note": "Lean: FiniteKSEntropy μ T (∃C: lim blockEntropy/n ≤ C) — конечная энтропия; в abstract/Thm 1 — h_μ(T)=0 (ноль). docs пишут «finite» — само-оговорка",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "301",
+  "paper": "The-trace-cone-classifies-Razak-Jacelon-stabilizations",
+  "config": "TraceIdealTransportSupport",
+  "decl": "OAI.TraceConeClassification.TraceConeEquiv.idealOrderIso_finIdeal (и др.)",
+  "verdict": "ослаблено",
+  "note": "Lean — вспомогательный результат §2 (перенос идеалов при эквивалентности конусов трасс); сама классификация A⊗W⊗K ≅ B⊗W⊗K — вне (docs)",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "241",
+  "paper": "Rigidity-of-the-Turing-degrees",
+  "config": "DegreeRigidity",
+  "decl": "OAI.TuringRigidity.ManuscriptMain.rigidity",
+  "verdict": "соответствует",
+  "note": "MainTheorem: каждый порядковый автоморфизм полной структуры тьюринговых степеней — тождественный — Thm 1",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "288",
+  "paper": "Kadisons-similarity-theorem-through-uniform-derivation-estimates",
+  "config": "KadisonSimilarity; UniformCommutator",
+  "decl": "OAI.KadisonSimilarity.similarityTheorem (+universalHyperreflexivity, universalCommutatorTheorem)",
+  "verdict": "соответствует",
+  "note": "SimilarityTheorem: любой ограниченный унитальный гомоморфизм A→B(H) сопряжён к *-гомоморфизму; + универсальная константа гиперрефлексивности — Thm 1–2",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "091",
+  "paper": "The-logarithmic-Brunn-Minkowski-conjecture",
+  "config": "LogBrunnMinkowski",
+  "decl": "OAI.LogBrunnMinkowski.main",
+  "verdict": "соответствует",
+  "note": "vol(K)^(1−t)·vol(L)^t ≤ vol(logCombination K L t) для симметричных выпуклых тел — Thm 1",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "356",
+  "paper": "Weak-Hessian-bounds-along-every-geodesic-in-RCD-spaces",
+  "config": "WeakHessian",
+  "decl": "OAI.WeakHessian.every_geodesic",
+  "verdict": "соответствует",
+  "note": "RCD(K,N) full support: слабая гессианова оценка ⇒ (F∘σ)″ ≤ ℓ² G∘σ вдоль каждой минимизирующей геодезической — Thm 1",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "195",
+  "paper": "A-Complete-Local-Domain-Without-a-Small-Cohen-Macaulay-Module",
+  "config": "SurfaceConeCandidateSupport",
+  "decl": "OAI.SmallCM.candidate_ring_properties",
+  "verdict": "ослаблено",
+  "note": "Lean — только свойства кольца-кандидата (3-мерное полное нётерово нормальное локальное с полем вычетов ℂ); «нет ненулевого конечно порождённого максимального CM-модуля» — вне (docs)",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "112",
+  "paper": "Beyond-the-Square-Root-Exponent-for-Depth-Three-Boolean-Circuits",
+  "config": "DepthThree",
+  "decl": "OAI.DepthThreeLowerBound.exists_polynomial_time_language_depth_three_lower_bound",
+  "verdict": "соответствует",
+  "note": "∃ поли-время язык: ∀A>0, при n≥N_A размер depth-3 OR–AND–OR схемы > 2^{A√n} — Thm 1",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "260",
+  "paper": "Area-controlled-end-replacement-and-the-Bondi-Penrose-inequality-in-the-CKS-class",
+  "config": "CKSBondiPenrose",
+  "decl": "OAI.CKSSourceExterior.area_controlled_end_replacement; OAI.CKSMain.schwarzschild_equality_examples",
+  "verdict": "соответствует",
+  "note": "замена CKS-конца на асимптотически плоский с DEC, сохранением компакта, ADM→Bondi; + равенство Шварцшильда при каждом m>0 — Thm 1 (+ равенства)",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "033",
+  "paper": "The-reverse-logarithmic-Kodaira-inequality-and-additivity",
+  "config": "LogKodairaFiberNegative",
+  "decl": "OAI.ReverseLogKodaira.SmoothProjectiveVariety.veryGenerally_fiber_negative_branch",
+  "verdict": "ослаблено",
+  "note": "Lean — только ветвь «κ слоя = −∞» (тогда κ(E)=κ(D)+κ(F) и все секции нулевые); обратная оценка для общего слоя — вне (docs)",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "307",
+  "paper": "A-counterexample-to-the-coarse-Novikov-conjecture",
+  "config": "CoarseAssembly",
+  "decl": "OAI.CoarseAssembly.bounded_geometry_graph_counterexample_unconditional",
+  "verdict": "соответствует",
+  "note": "контрпример: класс бесконечного порядка в KX₁, образ 0; неинъективность целочисленно и после ⊗ℚ — Thm 1",
+  "batch": "25c",
+  "source": "seed-json"
+ },
+ {
+  "doc": "299",
+  "paper": "The-Kirchberg-Rordam-character-criterion-September-25-2026",
+  "config": "CharacterCriterion",
+  "decl": "OAI.KirchbergRordam.character_criterion",
+  "verdict": "соответствует",
+  "note": "F_ω(A) без характеров ↔ A ≅ A⊗_min Z (Thm 1), через ≃⋆ₐ с MinTensor.Algebra A JiangSu.Algebra; вторая фраза abstract (бесконечная тензорная степень Z-стабильна) — отдельный результат, не в этой постановке",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "255",
+  "paper": "quasi-isometric-recognition-of-virtually-polycyclic-groups-September-24-2026",
+  "config": "PolycyclicRecognition",
+  "decl": "OAI.PolycyclicRecognition.group_recognition",
+  "verdict": "соответствует",
+  "note": "GroupCoarseEquivalence P J и IsVirtuallyPolycyclic P ⇒ IsVirtuallyPolycyclic J (+ конечного индекса подгруппа — равномерная решётка в разрешимой группе Ли) — Thm 1; плюс lattice_recognition и ограниченная высота (Thm 2)",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "244",
+  "paper": "The-Partition-Principle-does-not-imply-Choice-September-24-2026",
+  "config": "PartitionConsistency (+PartitionPrinciple)",
+  "decl": "OAI.PartitionConsistency.main_consistency",
+  "verdict": "соответствует",
+  "note": "Consistent ZF → Consistent (ZF ∪ {PP, ACwo, ¬AC}) (targetTheory, стр. 312) — Thm 1; модель из счётного транзитивного ground — Thm 2",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "378",
+  "paper": "The-Exponential-Time-Hypothesis-is-False-October-25-2026",
+  "config": "SubexponentialSAT",
+  "decl": "OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.exact_count_and_sat",
+  "verdict": "соответствует",
+  "note": "детерминированная машина точно считает #F за 2^{O(n(lnln n)^2/sqrt(ln n))} и poly-память — эквивалент n/(log n)^{1/2+o(1)} (MathVet: o(1) снизу); опровержение ETH — очевидное следствие, не отдельная теорема; кодировка каноническая (латин. L)",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "025",
+  "paper": "Short-Egyptian-fractions-September-25-2026",
+  "config": "EgyptianFractions + ShortEgyptianFractions",
+  "decl": "OAI.ShortEgyptian.main",
+  "verdict": "соответствует",
+  "note": "c₁ loglog b ≤ maxMinLength b ≤ c₂ loglog b (Thm 1) + любое a/b имеет разложение; счётные/отсутствующие знаменатели — EgyptianFractions (Problem337)",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "257",
+  "paper": "A-hyperbolic-group-with-no-geometric-CAT0-action-September-25-2026",
+  "config": "HyperbolicObstruction",
+  "decl": "OAI.HyperbolicObstruction.main",
+  "verdict": "соответствует",
+  "note": "MainStatement: конечный асферический комплекс с линейным дисковым неравенством, π1 без геометрического действия на собств. полном CAT(0); по docs не включены двумерность и запрет локально CAT(0) (есть только CAT(-1)) — следствия из abstract",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "343",
+  "paper": "Symplectic-Ball-Packings-in-Higher-Dimensions-September-23-2026",
+  "config": "BallPacking + BallPackingNecessity",
+  "decl": "OAI.HigherDimensionalBallPacking.main_theorem",
+  "verdict": "соответствует",
+  "note": "n≥3, k≥1: HasPacking ↔ (Σ R_i^n < R^n ∧ R_i+R_j<R) — Thm 1 дословно",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "076",
+  "paper": "Asymptotically-minimal-maxima-of-real-Littlewood-polynomials-September-23-2026",
+  "config": "AsymptoticallyMinimalLittlewood (+LittlewoodFiniteFlatness)",
+  "decl": "OAI.AsymptoticallyMinimalLittlewood.main",
+  "verdict": "соответствует",
+  "note": "для каждого N≥N₀ существуют ±1-полиномы с max на окружности ≤ (1+η)√N — Thm 1; следствие про merit factor не формализовано",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "073",
+  "paper": "The-Falconer-distance-conjecture-in-all-dimensions-September-23-2026",
+  "config": "FalconerAllDimensions (+PlanarFalconer)",
+  "decl": "OAI.Falconer.falconer_distance_conjecture",
+  "verdict": "соответствует",
+  "note": "∀ d≥2, E компакт, dimH E > d/2 ⇒ vol{r : ∃x,y∈E, dist x y = r} > 0 — Thm 1; плюс планарный случай",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "083",
+  "paper": "A-uniform-Hilbert-transform-estimate-for-Lipschitz-directions-September-25-2026",
+  "config": "LipschitzHilbert",
+  "decl": "OAI.LipschitzHilbert.main",
+  "verdict": "соответствует",
+  "note": "∃ a∈(0,1/2), C: ShortHilbertConclusion (равномерная L²-оценка усечённого Hilbert вдоль Lipschitz-поля v:R²→S¹) — Thm 1; uniform_truncation (независимость от внутреннего среза) и weak-(2,2) — по docs",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "108",
+  "paper": "A-cubic-lower-bound-for-border-determinantal-complexity-of-the-permanent-September-24-2026",
+  "config": "PermanentCubic (+SmoothInitialForm)",
+  "decl": "OAI.PermanentBorder.permanent_cubic_lower_bounds",
+  "verdict": "соответствует",
+  "note": "m≥1408: HasBorderDeterminant/HasExactDeterminant ⇒ n ≥ m³/(5529600 e) — Thm 1 дословно; общая Thm 2 — SmoothInitialForm; ABP-часть abstract в этой постановке не заявлена",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "373",
+  "paper": "A-counterexample-to-the-Monge-ansatz-for-the-three-marginal-Coulomb-cost-September-25-2026",
+  "config": "CoulombCounterexample",
+  "decl": "OAI.Problem356.coulomb_counterexample_and_equal_infima",
+  "verdict": "соответствует",
+  "note": "∃ гладкая ρ с C_c^∞ корнем на R³: минимум не достигается парой Borel-отображений, но инфимумы совпадают — Thm 1; обобщение d≥2, s>0 (Thm 2) отдельным конфигом не видно",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "295",
+  "paper": "Vanishing-of-higher-bounded-Hochschild-cohomology-September-23-2026",
+  "config": "KadisonRingrose",
+  "decl": "OAI.BoundedHochschild.KadisonRingrose.main_result",
+  "verdict": "соответствует",
+  "note": "для степени n+2 (≥2) ограниченный коцикл — дифференциал ограниченной коцепи (∃g с dg=f) на W*-алгебре, без ограничений сепарабельности/типа — Thm 1",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "151",
+  "paper": "A-C1-Counterexample-to-the-Entropy-Conjecture-September-25-2026",
+  "config": "C1EntropyCounterexample",
+  "decl": "OAI.Problem340.exists_C1_entropy_counterexample",
+  "verdict": "соответствует",
+  "note": "∃ q>0, C¹-самоотображение M=(R/100Z)×(S²)^{q+1} с h_top=0 и собственным значением 2 на H₂ (необратимое) — Thm 1",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "245",
+  "paper": "Weak-and-strong-normalization-in-pure-type-systems-September-25-2026",
+  "config": "TypeSystemNormalization",
+  "decl": "OAI.PureTypeSystem.weak_implies_strong",
+  "verdict": "соответствует",
+  "note": "SystemWeaklyNormalizing P → SystemStronglyNormalizing P без функциональности — Thm 1 дословно",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "012",
+  "paper": "The-joint-Dickman-law-for-consecutive-integers-September-24-2026",
+  "config": "JointDickman",
+  "decl": "OAI.JointDickmanPaper.joint_law",
+  "verdict": "соответствует",
+  "note": "плотность {P⁺(n)≤n^a, P⁺(n+1)≤n^b} → ρ(1/a)ρ(1/b) в обычной натуральной плотности — Thm 1; плотности порядков = 1/2 (increasing/decreasing_order)",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "333",
+  "paper": "Smooth-isometric-immersions-of-closed-surfaces-into-Euclidean-four-space-September-23-2026",
+  "config": "SurfaceImmersion",
+  "decl": "OAI.ClosedSurfaceR4.FiniteOrderSmoothing.smooth_isometric_immersion",
+  "verdict": "соответствует",
+  "note": "∀ замкнутая гладкая поверхность (M,g) → ∃ гладкое изометрическое погружение в R⁴, без ориентабельности — Thm 1",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "184",
+  "paper": "A-Logarithmic-Independence-Bound-for-Clique-Free-Graphs-September-25-2026",
+  "config": "CliqueFreeLog",
+  "decl": "OAI.CliqueFreeLog.logarithmic_independence_bound",
+  "verdict": "соответствует",
+  "note": "∀ r≥4, K_r-free G, avg deg d≥2 ⇒ α(G) ≥ c_r n log d/d — Thm 1 дословно",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "020",
+  "paper": "Squarefree-values-of-quartics-and-power-free-values-of-polynomials-September-24-2026",
+  "config": "PowerFreeValues",
+  "decl": "OAI.QuarticPowerFree.allDegrees",
+  "verdict": "соответствует",
+  "note": "f неприводим над Q, deg≥4, k=deg−2, локальная допустимость ⇒ DensityStatement f k (c_f X + o(X)) — Thm 1 (в Lean сразу все d≥4; в статье 4≤d≤8 + Browning для больших)",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "292",
+  "paper": "An-explicit-obstruction-to-nuclear-norm-ultrapower-embeddings-September-23-2026",
+  "config": "NuclearUltrapower",
+  "decl": "OAI.NuclearUltrapower.main_no_embedding",
+  "verdict": "соответствует",
+  "note": "MainStatementWithCuntzCorollary: явная C*(G), G=Z[1/2]³⋊(SL₃(Z)×Z), без унитального вложения в B^ω (B унитальная ненулевая ядерная, ω свободный) — Thm 1",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "160",
+  "paper": "Quantitative-Superexponential-Bounds-for-van-der-Waerden-Numbers-September-23-2026",
+  "config": "QuantitativeVanDerWaerden",
+  "decl": "OAI.QuantitativeVanDerWaerden.uniform_lower_bound",
+  "verdict": "соответствует",
+  "note": "∃K ∀k≥K, r≥2: k^{k·⌊log₂ r⌋/100000} < W(r,k) — Thm 1 (c=10⁻⁵, Nat.log 2 r = ⌊log₂⌋)",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "342",
+  "paper": "Taming-implies-compatibility-on-four-manifolds-September-23-2026",
+  "config": "TamingCompatibility",
+  "decl": "OAI.TamingCompatibility.taming_implies_compatibility",
+  "verdict": "соответствует",
+  "note": "J, тампованная симплектической формой α, ⇒ ∃η симплектическая, совместимая с J (замкнутое связное 4-многообразие) — Thm 1",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "326",
+  "paper": "The-cotype-cotype-conjecture-under-the-approximation-property-September-23-2026",
+  "config": "Cotype",
+  "decl": "OAI.Cotype.mainTarget_proved",
+  "verdict": "соответствует",
+  "note": "MainTarget X: K-выпуклость ↔ конечные котипы X и X* (для ненулевого вещественного банахова с AP) — Thm 1",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "026",
+  "paper": "Positive-lower-density-of-large-prime-gaps-September-25-2026",
+  "config": "PrimeGaps",
+  "decl": "OAI.Problem344.large_gaps_and_ratio_density",
+  "verdict": "соответствует",
+  "note": "∀C>0 ∃c>0 ∀N≥N₀: #{n≤N: p_{n+1}−p_n > C log p_n} ≥ cN ∧ плотность индексов роста p_n/n положительна — Thm 1 + следствие",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "240",
+  "paper": "A-CH-Obstruction-to-a-Prescribed-Categoricity-Threshold-September-24-2026",
+  "config": "CHObstruction",
+  "decl": "OAI.CHObstruction.main",
+  "verdict": "соответствует",
+  "note": "при CH: ∃ AEC в счётном языке, LS=ℵ₀, два неизоморфных модели размера hanf ℵ₀ = beth_{ω₂}, категорична выше tailThreshold — Thm 1",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "246",
+  "paper": "A-Modulus-Proof-of-Cannons-Conjecture-September-23-2026",
+  "config": "CannonGeometricAction",
+  "decl": "OAI.CannonRelease.cannon",
+  "verdict": "соответствует",
+  "note": "гиперболическая G (тонкие треугольники), ∂G ≃ₜ S² ⇒ ∃ρ: G →* H3Isom с собственным кокомпактным действием и конечным ядром — Thm 1",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "371",
+  "paper": "Stable-Self-Similar-Blowup-for-a-Supercritical-Defocusing-Schrodinger-Equation-on-the-Torus-September-24-2026",
+  "config": "DefocusingNLS",
+  "decl": "OAI.DefocusingNLS.stable_blowup",
+  "verdict": "соответствует",
+  "note": "∃ нечётное p≥p₀, k>8, открытое непустое U⊂H^k(T¹²): конечновременной самоподобный blowup — Thm 1; + gaussian_blowup/gaussian_not_almost_sure_global (следствие abstract)",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "252",
+  "paper": "a-torsion-free-hyperbolic-group-that-is-not-residually-finite-September-23-2026",
+  "config": "TorsionFreeHyperbolic",
+  "decl": "OAI.Release075.main",
+  "verdict": "соответствует",
+  "note": "∃ G: TorsionFree ∧ WordHyperbolic ∧ ¬ResiduallyFinite — Thm 1 дословно",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "017",
+  "paper": "The-irrationality-exponent-of-pi-is-2-September-24-2026",
+  "config": "PiExponent",
+  "decl": "OAI.PiExponent.main",
+  "verdict": "соответствует",
+  "note": "∀ν>2 ∃Q: |π−p/q| ≥ q^{−ν} при q≥Q, и sSup показателей = 2 — Thm 1; следствие про Flint–Hills вне постановки (docs)",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "159",
+  "paper": "Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026",
+  "config": "ErdosReciprocal",
+  "decl": "OAI.Erdos3.manuscriptReciprocalProgressionTheorem",
+  "verdict": "ослаблено",
+  "note": "Lean: ¬Summable(∑1/n по A) ⇒ ∀k HasAP A k — только качественная гипотеза Эрдёша; главная количественная Thm 1 (r_k(N) ≤ C_k N exp(−c_k(log N)^{ε_k})) вне постановки (docs сам это пишет)",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "329",
+  "paper": "Counterexamples-to-the-duality-conjecture-for-metric-entropy-September-24-2026",
+  "config": "MetricEntropyDuality",
+  "decl": "OAI.MetricEntropyDuality.exists_entropy_duality_counterexample_with_covers",
+  "verdict": "соответствует",
+  "note": "∀a,b≥1 ∃n, K (центр.-симм. выпуклое): b·log N(cube, a⁻¹K°) < log N(K, cube) — Thm 1",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "347",
+  "paper": "A-degenerate-counterexample-to-the-critical-number-Arnold-bound-September-23-2026",
+  "config": "ArnoldCounterexample",
+  "decl": "OAI.ArnoldCounterexample.main",
+  "verdict": "соответствует",
+  "note": "∃ гамильтонов φ на Q³ с #Fix=3 < 4 ≤ criticalNumber и вырожденной неподвижной точкой — Thm 1",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "111",
+  "paper": "One-Sample-Suffices-for-Matroid-Prophet-Inequalities-against-an-Almighty-Adversary-September-23-2026",
+  "config": "MatroidProphet (+MatroidSecretary)",
+  "decl": "OAI.MatroidProphet.one_sample",
+  "verdict": "соответствует",
+  "note": "OneSampleChallenge: одно независимое наблюдение на элемент, гарантия 2⁻³¹⁰ OPT при адаптивном к samples/V/seed порядке — Thm 1",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "146",
+  "paper": "Positive-Metric-Entropy-for-the-Standard-Map-at-Large-Parameters-September-23-2026",
+  "config": "StandardMapLyapunov (+StandardMapComponents/StandardMapEntropy)",
+  "decl": "OAI.StandardMapEntropy.main_entropy_complete",
+  "verdict": "соответствует",
+  "note": "∃k₀ ∀k≥k₀: metricEntropy area (standardMap k) > 0 ↔ PositiveLargestLyapunov k — Thm 1 (полный хвост параметров)",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "211",
+  "paper": "Brownian-continuum-random-tree-limits-of-finite-Fortuin-Kasteleyn-maps-above-four-September-24-2026",
+  "config": "FKCRT",
+  "decl": "OAI.FKCRT.finite_fk_maps_converge_to_brownian_crt",
+  "verdict": "соответствует",
+  "note": "MainStatement: ∀q>4 ∃c(q): n-рёберные FK-карты с масштабом c n^{−1/2} → Brownian CRT в GHP по всем n — Thm 1",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "169",
+  "paper": "Elementary-Positivity-of-Chromatic-Quasisymmetric-Functions-September-24-2026",
+  "config": "ElementaryPositivity",
+  "decl": "OAI.elementaryPositivityExpansion",
+  "verdict": "соответствует",
+  "note": "χ_G = Σ_{нондесцент σ} q^{ginv_G(σ)} e_{θ_G(σ)} — явное разложение ⇒ элементарная позитивность над ℕ[q] (Thm 1)",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "287",
+  "paper": "An-isomorphism-of-the-free-group-factors-September-23-2026",
+  "config": "InterpolatedFactors",
+  "decl": "OAI.FreeGroupFactorMain.Interpolation.allInterpolatedIsomorphic",
+  "verdict": "соответствует",
+  "note": "∀ r,s>1 (вкл. ∞): Nonempty (NormalTracialEquiv (interpolatedTrace r) (interpolatedTrace s)) — все интерполированные факторы свободных групп изоморфны (Thm 1/2)",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "008",
+  "paper": "The-Deligne-Drinfeld-conjecture-September-23-2026",
+  "config": "DeligneDrinfeld",
+  "decl": "OAI.DeligneDrinfeld.main",
+  "verdict": "соответствует",
+  "note": "MainStatement: Lie_Q⟨e₃,e₅,…⟩ → (W,{,}) изоморфизм градуированных алгебр Ли + непрерывный изоморфизм после пополнения по весу — Thm 1",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "361",
+  "paper": "A-counterexample-to-integer-degree-harmonic-dimension-comparison-September-25-2026",
+  "config": "HarmonicCounterexample",
+  "decl": "OAI.HarmonicCounterexample.main",
+  "verdict": "соответствует",
+  "note": "MainClaim: ∃ чётное n≥8 (в конструкции 16), k≥2 (50), полная гладкая метрика Ric≥0 с h_k(R^n,g) > h_k(R^n,g_E), евклидова у 0, 0<AVR<1 — Thm 1",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "242",
+  "paper": "Single-fold-Diophantine-representations-September-24-2026",
+  "config": "SingleFold",
+  "decl": "OAI.SingleFold.main",
+  "verdict": "соответствует",
+  "note": "MainStatement: ∀ r.e. S⊆Nⁿ (n≥1) ∃ полином P с ровно одним w∈N^m при a∈S и 0 иначе — Thm 1",
+  "batch": "25d",
+  "source": "seed-json"
+ },
+ {
+  "doc": "021",
+  "paper": "A quadratic bound for Jacobsthal's function",
+  "config": "JacobsthalIteratedLog",
+  "verdict": "соответствует",
+  "note": "поправка 004: смотрим JacobsthalImproved; Lean слабее — C·k² без log log",
+  "source": "pdf-manual"
+ },
+ {
+  "doc": "125",
+  "paper": "The approximation threshold for metric k-median",
+  "config": "—",
+  "verdict": "соответствует",
+  "note": "Thm 1.1 ↔ sInf approximationFactors = 1+2/e",
+  "source": "pdf-manual"
+ },
+ {
+  "doc": "167",
+  "paper": "A power saving for planar unit distances",
+  "config": "PlanarUnitDistances.main",
+  "verdict": "соответствует",
+  "note": "Thm 1.1 дословно",
+  "source": "pdf-manual"
+ },
+ {
+  "doc": "380",
+  "paper": "Strongly polynomial linear programming",
+  "config": "StronglyPolynomialFeasibility / StronglyPolynomialOptimization",
+  "verdict": "соответствует",
+  "note": "Thm 1, три исхода программы",
+  "source": "pdf-manual"
+ },
+ {
+  "doc": "380",
+  "paper": "Superpolynomial graph diameter of simple polytopes",
+  "config": "Hirsch.superpolynomial_graph_diameter",
+  "verdict": "соответствует",
+  "note": "Thm 1.1",
+  "source": "pdf-manual"
+ }
+]
