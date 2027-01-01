@@ -15,11 +15,12 @@ really checkable here and how to put numbers on it.
 This is a trust map for a 212,000-file Lean corpus. The audit does not answer "are the theorems true"; it answers
 "what exactly is checked here, and on what grounds".
 
-- **128 of 631 theorems passed Comparator in our runs** (64 configs of 458: a batch of 37 plus 27 more): the
-  type of the solution theorem equals the challenge statement, the proof (after export via `lean4export`) was
+- **129 of 631 theorems passed Comparator in our runs** (65 configs of 458: a batch of 37 plus 27 more plus 1):
+  the type of the solution theorem equals the challenge statement, the proof (after export via `lean4export`) was
   accepted by the Lean kernel (for 2 configs also by the independent Rust kernel nanoda), no axioms beyond the
   permitted ones. MathVet checked another 417 configs of its snapshot, Andrew Sutherland (MIT) checked 27 of our 38
-  uncovered ones. "Proved exactly as stated in the challenge"; whether the statement itself is right is a
+  uncovered ones, `Sunflower` was checked by Papex Labs (27 Nov 2026: Comparator with the OpenAI config + nanoda,
+  both kernels accepted). "Proved exactly as stated in the challenge"; whether the statement itself is right is a
   separate question (see below).
 - **All 631 statements were parsed, and 457/457 top-level statements compile** — the condition is written in the
   language without errors. That is "the blueprint is readable", not "the house stands".
@@ -28,17 +29,15 @@ This is a trust map for a 212,000-file Lean corpus. The audit does not answer "a
   constants match in substance): **108 match, 12 are weaker (10.0 %)**, no direct contradiction with the text
   was found; all 12 are self-caveats of the docs. The verdict is one auditor reading statements, not a proof
   that no discrepancies exist in the corpus.
-- **Comparator covers 454 of 458 configs (99.1 %)** when our runs (64 configs), MathVet's runs (417 of the 419
+- **Comparator covers 456 of 458 configs (99.6 %)** when our runs (65 configs), MathVet's runs (417 of the 419
   challenge files of their 29 Oct snapshot: 401 sandboxed + 16; lists joined by name: 417 exact + 1 nested +
-  1 renamed) and the independent checks of Andrew Sutherland (MIT: 27 of our 38 uncovered ones, several kernels —
-  Lean default, nanoda, lean4lean, con-leche, con-ron, paranoid) are combined. **4 configs are not covered** —
-  the heaviest closures: SmoothPoincareClearing (3637 modules), Sunflower (6613), ArithmeticHierarchy (11530),
-  nested Hodge (≈33,170). The manifest says `review: unchecked` — no independent check of the "statement ↔ proof"
-  pair exists for these 4 (445 of 457 challenge statements were written inside the repository, 12 carry the
-  external Formal Conjectures copyright). Accounting without double counting: 417 (MathVet) + 30 ours outside
-  MathVet (the other 34 of our 64 they already have) + 7 configs nobody had (Sutherland has 27, of which 20 are
-  already in ours) = 454. Coverage is about the "statement ↔ proof" pairs, not about whether the statements
-  themselves are right.
+  1 renamed), the independent checks of Andrew Sutherland (MIT: 27 of our 38 uncovered ones, several kernels —
+  Lean default, nanoda, lean4lean, con-leche, con-ron, paranoid) and one config by Papex Labs (`Sunflower`) are
+  combined. **2 configs are not covered:** ArithmeticHierarchy (Papex, 2 Dec 2026: statement and axioms passed,
+  but no kernel answered — machine recalled, nanoda stack overflow) and nested Hodge (≈33,170 modules; closure
+  build in progress). Accounting without double counting: 417 (MathVet) + 31 ours outside MathVet (the other 34
+  of our 65 they already have) + 7 Sutherland (of his 27, 20 are already in ours) + 1 Papex = 456. Coverage is
+  about the "statement ↔ proof" pairs, not about whether the statements themselves are right.
 
 Verification is a filter, not a pump: Lean and Comparator do not suggest new theorems, they just do not let an
 error pass unnoticed. What they do give: formalization forces precise statements (you see exactly what was
@@ -101,10 +100,12 @@ Only if all three hold: "Your solution is okay!". The framing matters: the chall
 trusted, while the solution is the party trying to convince you. The examiner checks the answer against the
 exam paper; whether the paper itself is the right one is not its call.
 
-We ran **64 configs / 128 theorems** this way — all passed ("Your solution is okay!"): a first batch of 37
-configs / 70 theorems and 27 more configs / 58 theorems (Hirsch, Beal, FLT, ERH, abc, Vojta, Schanuel, VPVNP,
-YamabeFamily, MultitapeWeakETH, NearSquareRootMultiplication, SubexponentialSAT, LinearProgramming and others);
-two configs also with the independent Rust kernel (nanoda). Along the way we had to build Comparator on Windows without the Linux
+We ran **65 configs / 129 theorems** this way — all passed ("Your solution is okay!"): a first batch of 37
+configs / 70 theorems, 27 more configs / 58 theorems (Hirsch, Beal, FLT, ERH, abc, Vojta, Schanuel, VPVNP,
+YamabeFamily, MultitapeWeakETH, NearSquareRootMultiplication, SubexponentialSAT, LinearProgramming and others)
+and 1 config / 1 theorem — `SmoothPoincareClearing` (Comparator ran 12.4 h on a 3637-module closure; the first
+check of this solution module that we know of — the statement is the same as `SmoothPoincare`, which Sutherland
+and Toledo checked). Two configs also with the independent Rust kernel (nanoda). Along the way we had to build Comparator on Windows without the Linux
 sandbox landrun: in the old comparator (v4.34.0) it is the only Linux-specific part; it is replaced by direct
 child-process execution — without file-system isolation (the statement-vs-proof check is unaffected, but for
 reproduction on Windows this matters).
@@ -191,14 +192,20 @@ turns from a cliché into a concrete list.
 - **ukbiwin-oss/openai-math-verification** — independent Comparator replications of 4 challenges on two
   machines and the second kernel nanoda (13 challenges); `SubexponentialSAT` at `4eaee875` is accepted by
   both kernels.
+- **Papex Labs** (papex.org) — 55 claims, Comparator on 31 (OpenAI configs, 25 Nov snapshot): Sunflower —
+  pass (27 Nov, Lean kernel and nanoda), ArithmeticHierarchy — statement and axioms pass, but no kernel answered
+  (2 Dec: build 10 h 47 min, machine recalled, nanoda stack overflow).
+- **erdosproblemaday.com (P. White)** — rebuild and fresh kernel replay of Sunflower (7,315 modules), bridge to
+  Formal Conjectures #20; **C. Toledo (cert-machine)** — Comparator replay of `SmoothPoincare` with Lean and
+  nanoda (38 min, rented machine).
 - **Xena / K. Buzzard** — 4-step check standard; 38 of ~290 Lean files do not state the main theorem;
   **mrubinst** — ERH (5 checkers); **yuyauchuncn-dot** — citation graph; **mathcommunity/oai-math-revised** —
   community corrections and discussions.
 
 ## What this is not
 
-- It is **not a proof of correctness** of the corpus: our runs are 64 configs out of 458 (454 of 458 with MathVet
-  and Sutherland), and only at the level of "statement = type of the proven theorem". Comparing a formal
+- It is **not a proof of correctness** of the corpus: our runs are 65 configs out of 458 (456 of 458 with
+  MathVet, Sutherland and Papex), and only at the level of "statement = type of the proven theorem". Comparing a formal
   statement with the classical one is work for a human who knows the field; other independent audits have
   partially done that (see "External context" and the links in the repo).
 - It is **not "AI solved the Riemann hypothesis"**: what is proved is a formal statement; what it means and
@@ -214,10 +221,10 @@ turns from a cliché into a concrete list.
 
 ## What remains
 
-- 4 of 458 configs are not covered by Comparator: SmoothPoincareClearing, Sunflower, ArithmeticHierarchy and the
-  nested Hodge one — the heaviest closures (from 3.6 to 33 thousand modules; hours to build each on our PC).
-- Of 631 theorems, 128 are machine-checked by our runs (64 configs; plus 417 configs by MathVet and 27 by
-  Sutherland); of the 752 manuscripts, 120 were compared with statements. The rest is a sample, not a full pass;
+- 2 of 458 configs are not covered by Comparator: **ArithmeticHierarchy** (Papex: statement and axioms passed,
+  but no kernel answered) and the **nested Hodge** one (33,170 modules; closure build in progress).
+- Of 631 theorems, 129 are machine-checked by our runs (65 configs; plus 417 configs by MathVet, 27 by
+  Sutherland and 1 by Papex); of the 752 manuscripts, 120 were compared with statements. The rest is a sample, not a full pass;
   verdicts are a reading of statements and texts (one auditor plus a second annotator).
 - OpenAI's own `review: unchecked` is an invitation to statement review. Until someone closes it,
   "formalized" remains a weaker claim than "verified".

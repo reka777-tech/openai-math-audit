@@ -1,4 +1,4 @@
-# Comparator verdicts, extra batch (27 configs / 58 theorems)
+# Comparator verdicts, extra batch (28 configs / 59 theorems)
 
 Format: config | theorems | kernels | verdict
 
@@ -29,3 +29,4 @@ Format: config | theorems | kernels | verdict
 - ComparatorChallenges/NearSquareRootMultiplication.json | 2 | Lean | Your solution is okay!
 - ComparatorChallenges/SubexponentialSAT.json | 1 | Lean | Your solution is okay!
 - ComparatorChallenges/LinearProgramming.json | 2 | Lean | Your solution is okay!
+- ComparatorChallenges/SmoothPoincareClearing.json | 1 | Lean | Your solution is okay!

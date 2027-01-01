@@ -19,8 +19,8 @@
 | семейств / рукописей (CONTENTS.md)                   | 380 / 752                        |
 | `main_results` в `lean/formalization.yaml`           | 293 записи в 235 файлах          |
 | comparator-конфигов (JSON в `ComparatorChallenges/`) | 458                              |
-| Comparator: наши прогоны                             | 64 конфига / 128 теорем          |
-| Comparator: покрытие (наши ∪ MathVet ∪ Sutherland)   | 454 из 458 (99,1 %)              |
+| Comparator: наши прогоны                             | 65 конфигов / 129 теорем         |
+| Comparator: покрытие (наши ∪ MathVet ∪ Sutherland ∪ Papex) | 456 из 458 (99,6 %)        |
 | `review:` в манифесте                                | `unchecked`, `automation: agent` |
 | модулей в графе импортов (OAI + Comparator)          | 212 301                          |
 | рёбер графа импортов                                 | 501 112                          |
@@ -51,12 +51,12 @@ ABC ~23 %, e+π ~16 %, ERH ~11 %, Шанюэль ~2,4 %.
 В списке зависимых — ABC (2), ERH (2), Шанюэль (2), Бил, ВТФ, Загир, пад-Шанюэль, e+π, Войта (4) и др.
 См. `data/graph4_res.json` (`fanin_top`, `closure_sizes`).
 
-### Comparator: 64 конфига / 128 теорем (наши прогоны)
+### Comparator: 65 конфигов / 129 теорем (наши прогоны)
 
 `lake env comparator.exe ComparatorChallenges/<Name>.json` → `Your solution is okay!` (ядро Lean; для двух
 конфигов с `enable_nanoda: true` — ещё и независимое Rust-ядро nanoda v0.4.33).
 
-Две непересекающиеся партии:
+Три партии:
 
 - **37 конфигов / 70 теорем** — AmplitudeDamping, ArtinCAT0, PadicLogarithms, ClassicalABC,
   ExtendedRiemannHypothesis, TraceIdealTransportSupport, ArtinParabolicIntersections + 30 малых конфигов
@@ -67,12 +67,17 @@ ABC ~23 %, e+π ~16 %, ERH ~11 %, Шанюэль ~2,4 %.
   CurvePeriodApproximation, CurvePeriodSubspace, PiPolynomialApproximation, HeckeArtin, UnboundedVojta,
   TruncatedVojta, EffectiveVojta, VPVNP, YamabeFamily, MultitapeWeakETH, NearSquareRootMultiplication,
   SubexponentialSAT, LinearProgramming. Таблица: `data/verdicts_extra.md`, сырьё: `data/uncovered_results.jsonl`.
+- **1 конфиг / 1 теорема** — `SmoothPoincareClearing` (`OAI.Geometry.SmoothPoincareClearing.smooth_dimension_four_false`):
+  Comparator шёл 12,4 ч, ядро Lean приняло (лог — `data/spc_comparator.log`). Первая известная нам проверка этого
+  solution-модуля (утверждение то же, что у `SmoothPoincare`, который проверяли Sutherland и Toledo; сборка
+  замыкания — 3637 модулей).
 
-**Покрытие Comparator (наши 64 ∪ MathVet 417 ∪ независимые проверки Sutherland 27) — 454 из 458 конфигов
-(99,1 %).** Счёт без двойного учёта: 417 + 30 наших вне MathVet (34 из 64 у MathVet уже есть) + 7 конфигов
-Sutherland, которых не было ни у кого (из его 27 — 20 уже наши) = 454. Это про пары «постановка ↔ доказательство»,
-а не про правильность самих постановок. Не покрыто 4 — самые тяжёлые замыкания: SmoothPoincareClearing (3637 модулей), Sunflower (6613),
-ArithmeticHierarchy (11530), вложенный Hodge (33168).
+**Покрытие Comparator (наши 65 ∪ MathVet 417 ∪ Sutherland 27 ∪ Papex Labs 1) — 456 из 458 конфигов (99,6 %).**
+Счёт без двойного учёта: 417 + 31 наших вне MathVet (34 из 65 у MathVet уже есть) + 7 Sutherland
+(из его 27 — 20 уже наши) + 1 Papex (`Sunflower`: 27.11.2026, Comparator с конфигом OpenAI + nanoda; Lean-ядро
+и nanoda приняли) = 456. Это про пары «постановка ↔ доказательство», а не про правильность самих постановок.
+Не покрыто 2: **ArithmeticHierarchy** (Papex 02.12.2026: statement и аксиомы pass, но ни одно ядро не ответило —
+машину отозвали, nanoda stack overflow) и **вложенный Hodge** (33 170 модулей; сборка замыкания в работе).
 
 Ограничения: проверялась только связка «challenge-постановка = тип теоремы решения» (Comparator), а не
 соответствие постановки классическому утверждению. В манифесте — `review: unchecked`; из 457
@@ -106,6 +111,9 @@ challenge-формулировок (`.lean` в корне `ComparatorChallenges/
 - [davegoldblatt/openai-zeta-proof-check](https://github.com/davegoldblatt/openai-zeta-proof-check) — zeta 7/8, два ядра
 - [unaltuzun/exponential-time-hypothesis-verify](https://github.com/unaltuzun/exponential-time-hypothesis-verify) — ETH, Comparator
 - [erenciracioglu-dotcom/openai-math-9-4-lean-check](https://github.com/erenciracioglu-dotcom/openai-math-9-4-lean-check) — ω ≤ 9/4 на Windows
+- [Papex Labs](https://papex.org/blog/what-is-lean-what-checked-in-lean-covers) — 55 заявлений, Comparator по 31 (конфиги OpenAI): Sunflower — pass (27.11), ArithmeticHierarchy — statement/аксиомы pass, ядра не ответили (02.12)
+- [erdosproblemaday.com (P. White)](https://www.erdosproblemaday.com/day/20-openai-sunflower-lean-replayed-and-535-follows) — пересборка и свежий kernel replay Sunflower (7315 модулей), мост к Formal Conjectures #20
+- [C. Toledo, cert-machine](https://carlostoledo.co/reports/smooth-poincare.html) — Comparator-реплей SmoothPoincare (Lean + nanoda), 38 мин на арендованной машине
 - [MathVet](https://math.vet/openai-math) — fidelity-таблица по 373 семействам (41% «as stated» / 25% narrower / 34% без Lean), Comparator на 417 из 419 челленджей своего снимка (401 sandboxed + 16)
 - [HumanLean](https://humanlean.ai) — proof-faithfulness (расхождения в формулировках и аргументах; Navier–Stokes, Quasi-Riemann, 3 статьи openai/math, 29 PapersWithLean)
 - [Xena Project / K. Buzzard](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/) — 4 шага проверки; 38 из ~290 Lean-файлов не формулируют главную теорему
@@ -121,8 +129,9 @@ data/graph4_res.json       — fan-in топ-100, размеры замыкан�
 data/scan_basic.json       — результат статического скана (счётчики маркеров)
 data/batch_results.jsonl   — сырые результаты Comparator-батчей
 data/verdicts.md           — сводная таблица 37 конфигов / 70 теорем (партия 1)
-data/verdicts_extra.md     — 27 конфигов / 58 теорем (добор)
+data/verdicts_extra.md     — 28 конфигов / 59 теорем (добор)
 data/uncovered_results.jsonl — сырые результаты добора (Comparator)
+data/spc_comparator.log    — лог Comparator-прогона SmoothPoincareClearing (12,4 ч)
 data/manuscripts_verdicts.json — 120 вердиктов «рукопись ↔ постановка» (108/12)
 scripts/graph4.py          — граф импортов (все формы import: public/private/meta/all) и fan-in
 scripts/tensor_share.py    — доля Tensor-ядра в замыкании каждого результата

@@ -20,8 +20,8 @@ in the statements".
 | families / manuscripts (CONTENTS.md)                 | 380 / 752                        |
 | `main_results` in `lean/formalization.yaml`          | 293 entries in 235 files         |
 | comparator configs (JSON in `ComparatorChallenges/`) | 458                              |
-| Comparator, our runs                                 | 64 configs / 128 theorems        |
-| Comparator coverage (ours ∪ MathVet ∪ Sutherland)    | 454 of 458 (99.1 %)              |
+| Comparator, our runs                                 | 65 configs / 129 theorems        |
+| Comparator coverage (ours ∪ MathVet ∪ Sutherland ∪ Papex) | 456 of 458 (99.6 %)        |
 | `review:` in the manifest                            | `unchecked`, `automation: agent` |
 | modules in the import graph (OAI + Comparator)       | 212,301                          |
 | import graph edges                                   | 501,112                          |
@@ -53,12 +53,12 @@ ABC ~23 %, e+π ~16 %, ERH ~11 %, Schanuel ~2.4 %.
 The dependents include ABC (2), ERH (2), Schanuel (2), Beal, FLT, Zagier, p-adic Schanuel, e+π, Vojta (4),
 and others. See `data/graph4_res.json` (`fanin_top`, `closure_sizes`).
 
-### Comparator: 64 configs / 128 theorems (our runs)
+### Comparator: 65 configs / 129 theorems (our runs)
 
 `lake env comparator.exe ComparatorChallenges/<Name>.json` → `Your solution is okay!` (Lean kernel; for the two
 configs with `enable_nanoda: true` also the independent Rust kernel nanoda v0.4.33).
 
-Two disjoint batches:
+Three batches:
 
 - **37 configs / 70 theorems** — AmplitudeDamping, ArtinCAT0, PadicLogarithms, ClassicalABC,
   ExtendedRiemannHypothesis, TraceIdealTransportSupport, ArtinParabolicIntersections + 30 small configs
@@ -69,12 +69,18 @@ Two disjoint batches:
   CurvePeriodApproximation, CurvePeriodSubspace, PiPolynomialApproximation, HeckeArtin, UnboundedVojta,
   TruncatedVojta, EffectiveVojta, VPVNP, YamabeFamily, MultitapeWeakETH, NearSquareRootMultiplication,
   SubexponentialSAT, LinearProgramming. Table: `data/verdicts_extra.md`, raw: `data/uncovered_results.jsonl`.
+- **1 config / 1 theorem** — `SmoothPoincareClearing` (`OAI.Geometry.SmoothPoincareClearing.smooth_dimension_four_false`):
+  Comparator ran 12.4 h, the Lean kernel accepted (log: `data/spc_comparator.log`). The first check of this solution
+  module that we know of (same statement as `SmoothPoincare`, which Sutherland and Toledo checked; closure build
+  — 3637 modules).
 
-**Comparator coverage (our 64 ∪ MathVet 417 ∪ Sutherland's independent checks 27) — 454 of 458 configs
-(99.1 %).** Accounting without double counting: 417 + 30 ours outside MathVet (34 of our 64 are already theirs)
-+ 7 Sutherland configs nobody had (of his 27, 20 are already ours) = 454. This is about "statement ↔ proof"
-pairs, not about whether the statements themselves are right. Uncovered: 4 — the heaviest closures: SmoothPoincareClearing (3637 modules), Sunflower (6613),
-ArithmeticHierarchy (11530), nested Hodge (33168).
+**Comparator coverage (our 65 ∪ MathVet 417 ∪ Sutherland 27 ∪ Papex Labs 1) — 456 of 458 configs (99.6 %).**
+Accounting without double counting: 417 + 31 ours outside MathVet (34 of our 65 are already theirs) + 7
+Sutherland (of his 27, 20 are already ours) + 1 Papex (`Sunflower`: 27 Nov 2026, Comparator with the OpenAI
+config + nanoda; the Lean kernel and nanoda accepted) = 456. This is about "statement ↔ proof" pairs, not about
+whether the statements themselves are right. Uncovered: 2 — **ArithmeticHierarchy** (Papex, 2 Dec 2026:
+statement and axioms passed, but no kernel answered — machine recalled, nanoda stack overflow) and **nested
+Hodge** (33,170 modules; closure build in progress).
 
 Limitations: only the link "challenge statement = type of the solution theorem" (Comparator) was checked, not
 whether the statement matches the classical claim. The manifest says `review: unchecked`; of 457 challenge
@@ -109,6 +115,9 @@ All 458 configs / 631 theorems parsed; details in `NOTE.en.md`, section "What a 
 - [davegoldblatt/openai-zeta-proof-check](https://github.com/davegoldblatt/openai-zeta-proof-check) — zeta 7/8, two kernels
 - [unaltuzun/exponential-time-hypothesis-verify](https://github.com/unaltuzun/exponential-time-hypothesis-verify) — ETH, Comparator
 - [erenciracioglu-dotcom/openai-math-9-4-lean-check](https://github.com/erenciracioglu-dotcom/openai-math-9-4-lean-check) — ω ≤ 9/4 on Windows
+- [Papex Labs](https://papex.org/blog/what-is-lean-what-checked-in-lean-covers) — 55 claims, Comparator on 31 (OpenAI configs): Sunflower — pass (27 Nov), ArithmeticHierarchy — statement/axioms pass, no kernel answered (2 Dec)
+- [erdosproblemaday.com (P. White)](https://www.erdosproblemaday.com/day/20-openai-sunflower-lean-replayed-and-535-follows) — rebuild and fresh kernel replay of Sunflower (7,315 modules), bridge to Formal Conjectures #20
+- [C. Toledo, cert-machine](https://carlostoledo.co/reports/smooth-poincare.html) — Comparator replay of SmoothPoincare (Lean + nanoda), 38 min on a rented machine
 - [MathVet](https://math.vet/openai-math) — fidelity table for 373 families (41% "as stated" / 25% narrower / 34% no Lean), Comparator on 417 of 419 challenges of their snapshot (401 sandboxed + 16)
 - [HumanLean](https://humanlean.ai) — proof faithfulness (differences in statements and arguments; Navier–Stokes, Quasi-Riemann, 3 openai/math papers, 29 PapersWithLean)
 - [Xena Project / K. Buzzard](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/) — 4-step check standard; 38 of ~290 Lean files do not state the main theorem
@@ -124,8 +133,9 @@ data/graph4_res.json       — fan-in top-100, closure sizes of 235 roots, exter
 data/scan_basic.json       — static scan result (marker counters)
 data/batch_results.jsonl   — raw Comparator batch results
 data/verdicts.md           — summary table of 37 configs / 70 theorems (batch 1)
-data/verdicts_extra.md     — 27 configs / 58 theorems (follow-up)
+data/verdicts_extra.md     — 28 configs / 59 theorems (follow-up)
 data/uncovered_results.jsonl — raw Comparator results of the follow-up
+data/spc_comparator.log    — Comparator log of the SmoothPoincareClearing run (12.4 h)
 data/manuscripts_verdicts.json — 120 manuscript ↔ statement verdicts (108/12)
 scripts/graph4.py          — import graph (all import forms: public/private/meta/all) and fan-in
 scripts/tensor_share.py    — Tensor core's share of each result's closure

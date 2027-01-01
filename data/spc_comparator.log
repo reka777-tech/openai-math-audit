@@ -1,0 +1,39 @@
+warning: PrimeNumberTheoremAnd: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\PrimeNumberTheoremAnd' has local changes
+warning: lemmata: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\lemmata' has local changes
+warning: cslib: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\cslib' has local changes
+warning: complexitylib: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\complexitylib' has local changes
+warning: HexBareiss: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\HexBareiss' has local changes
+warning: StrongPNT: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\StrongPNT' has local changes
+warning: AbsorptionCutoff: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\AbsorptionCutoff' has local changes
+warning: HexLLL: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\HexLLL' has local changes
+warning: HexArith: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\HexArith' has local changes
+Building ComparatorChallenges.SmoothPoincareClearing
+warning: PrimeNumberTheoremAnd: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\PrimeNumberTheoremAnd' has local changes
+warning: lemmata: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\lemmata' has local changes
+warning: cslib: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\cslib' has local changes
+warning: complexitylib: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\complexitylib' has local changes
+warning: HexBareiss: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\HexBareiss' has local changes
+warning: StrongPNT: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\StrongPNT' has local changes
+warning: AbsorptionCutoff: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\AbsorptionCutoff' has local changes
+warning: HexLLL: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\HexLLL' has local changes
+warning: HexArith: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\HexArith' has local changes
+⚠ [8924/8924] Replayed ComparatorChallenges.SmoothPoincareClearing
+warning: ComparatorChallenges/SmoothPoincareClearing.lean:42:8: declaration uses `sorry`
+Build completed successfully (8924 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.Geometry.SmoothPoincareClearing.smooth_dimension_four_false, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from ComparatorChallenges.SmoothPoincareClearing
+Building OAI.Geometry.SmoothPoincareClearing
+warning: PrimeNumberTheoremAnd: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\PrimeNumberTheoremAnd' has local changes
+warning: lemmata: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\lemmata' has local changes
+warning: cslib: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\cslib' has local changes
+warning: complexitylib: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\complexitylib' has local changes
+warning: HexBareiss: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\HexBareiss' has local changes
+warning: StrongPNT: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\StrongPNT' has local changes
+warning: AbsorptionCutoff: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\AbsorptionCutoff' has local changes
+warning: HexLLL: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\HexLLL' has local changes
+warning: HexArith: repository 'C:\Users\MAG\Hermes_projects\lean-proof-check\.lake/packages\HexArith' has local changes
+Build completed successfully (8048 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, OAI.Geometry.SmoothPoincareClearing.smooth_dimension_four_false, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from OAI.Geometry.SmoothPoincareClearing
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+EXIT=0
