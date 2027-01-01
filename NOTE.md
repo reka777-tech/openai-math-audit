@@ -17,7 +17,7 @@
 - **129 теорем из 631 прошли Comparator нашими прогонами** (65 конфигов из 458; партия 37 + добор 27 + 1):
   тип теоремы в решении совпадает с challenge-постановкой, доказательство (после выгрузки через `lean4export`)
   принято ядром Lean (2 конфига — ещё и независимым Rust-ядром nanoda), аксиом сверх разрешённых нет.
-  Ещё 417 конфигов своего снимка проверили MathVet, 27 из наших 38 непокрытых — Andrew Sutherland (MIT),
+  Ещё 417 конфигов своего снимка проверили MathVet, 27 из 38, остававшихся непокрытыми после MathVet и наших первых 37 конфигов — Andrew Sutherland (MIT),
   `Sunflower` — Papex Labs (27.11.2026: Comparator с конфигом OpenAI + nanoda, оба ядра приняли).
   Это «доказано ровно как записано в постановке»; правильна ли сама постановка — отдельный вопрос (см. ниже).
 - **631 постановка** разобрана, и **457/457 корневых постановок компилируются** — условие записано на языке
@@ -29,12 +29,12 @@
   расхождений в корпусе.
 - **Comparator'ом покрыто 456 из 458 конфигов (99,6 %)**, если сложить наши прогоны (65 конфигов), MathVet
   (417 из 419 challenge-файлов их снимка от 29.10: 401 sandboxed + 16; списки сшиты по именам: 417 точных +
-  1 вложенный + 1 переименованный), независимые проверки Andrew Sutherland (MIT: 27 из наших 38 непокрытых,
+  1 вложенный + 1 переименованный), независимые проверки Andrew Sutherland (MIT: 27 из 38, остававшихся непокрытыми после MathVet и наших первых 37 конфигов,
   несколькими ядрами — Lean default, nanoda, lean4lean, con-leche, con-ron, paranoid) и один конфиг Papex
   (`Sunflower`). **Не покрыто 2:** ArithmeticHierarchy (Papex 02.12.2026: statement и аксиомы pass, но ни одно
   ядро не ответило — машину отозвали, nanoda stack overflow) и вложенный Hodge (≈33 170 модулей; сборка
   замыкания в работе). Счёт без двойного учёта: 417 (MathVet) + 31 наших вне MathVet (остальные 34 из 65
-  у них уже есть) + 7 конфигов Sutherland (из его 27 — 20 уже в наших) + 1 Papex = 456. Покрытие — это про
+  у них уже есть) + 7 конфигов Sutherland (из его 27 — 20 уже в наших) + 1 Papex = 456 (списки — `data/coverage_accounting.md`). Покрытие — это про
   пары «постановка ↔ доказательство», а не про правильность самих постановок.
 
 Проверка — фильтр, а не насос: Lean и Comparator не подсказывают новых теорем, они лишь не дают ошибке пройти
@@ -101,7 +101,8 @@ Comparator ставит между ними машинного экзамена�
 Мы прогнали так **65 конфигов / 129 теорем** — все прошли («Your solution is okay!»): первая партия 37
 конфигов / 70 теорем, добор 27 конфигов / 58 теорем (Hirsch, Beal, ВТФ, ERH, abc, Vojta, Шанюэль, VPVNP,
 YamabeFamily, MultitapeWeakETH, NearSquareRootMultiplication, SubexponentialSAT, LinearProgramming и др.)
-и 1 конфиг / 1 теорема — `SmoothPoincareClearing` (Comparator шёл 12,4 ч при замыкании 3637 модулей; первая
+и 1 конфиг / 1 теорема — `SmoothPoincareClearing` (Comparator шёл 12,4 ч при замыкании 3637 модулей; Lean 4.34.1, mathlib `d13f23b7`,
+comparator v4.34.0, lean4export v4.34.0, корпус `d8a83e95`; первая
 известная нам проверка этого solution-модуля — утверждение то же, что у `SmoothPoincare`, проверенного
 Sutherland и Toledo). Два конфига — ещё и с независимым ядром nanoda (Rust). Заодно пришлось собрать Comparator под Windows без
 Linux-песочницы landrun: у старого comparator (v4.34.0) она единственное линукс-зависимое место;
@@ -182,16 +183,17 @@ Comparator этого не заметит. «Формально проверен
   снимок `4eaee875`; наши вердикты с ними сверены (конфликтов нет).
 - **Andrew Sutherland (MIT)** — независимые проверки по страницам `math.mit.edu/~drew` (lean4export →
   изолированные машины, Lean 4.34.1, несколько ядер: Lean default, nanoda, lean4lean, con-leche, con-ron,
-  paranoid): 27 из наших 38 непокрытых — все pass; на новом семействе BSD (386, коммит `25d68c0`) — 48/48.
+  paranoid): 27 из 38, остававшихся непокрытыми после MathVet и наших первых 37 конфигов — все pass; на новом семействе BSD (386, коммит `25d68c0`) — 48/48.
 - **HumanLean (ETH Zürich)** — proof-faithfulness: расхождения между статьёй и её формализацией.
 - **V. Podoliako, «An outside reading of the statement files of OpenAI's BSD family»** (alphaXiv, 20.12) —
   тот же угол, что наш аудит формулировок: чтение statement-файлов семейства 386, 11 Lean-проб; замечаний
   высокой и средней важности нет, 3 низких + 1 информационное.
 - **ukbiwin-oss/openai-math-verification** — независимые Comparator-репликации 4 челленджей на двух машинах
   и второе ядро nanoda (13 челленджей); `SubexponentialSAT` на `4eaee875` принимают оба ядра.
-- **Papex Labs** (papex.org) — 55 заявлений, Comparator по 31 (конфиги OpenAI, снимок 25.11): Sunflower —
-  pass (27.11, Lean kernel и nanoda), ArithmeticHierarchy — statement и аксиомы pass, но ни одно ядро не
-  ответило (02.12: сборка 10 ч 47 мин, машину отозвали, nanoda stack overflow).
+- **Papex Labs** (papex.org) — 55 заявлений, Comparator по 31 (конфиги OpenAI, снимок `3344da59`; [RECORD](https://github.com/papexlabs/checks/blob/main/audit-oai-math-2026-11-24/RECORD.md)):
+  Sunflower — pass (27.11, Lean kernel и nanoda; [PXC-627](https://papex.org/PXC-627)), ArithmeticHierarchy —
+  statement и аксиомы pass, но ни одно ядро не ответило (02.12: сборка 10 ч 47 мин, машину отозвали,
+  nanoda stack overflow; [PXC-623](https://papex.org/PXC-623)).
 - **erdosproblemaday.com (P. White)** — пересборка и свежий kernel replay Sunflower (7 315 модулей),
   мост к Formal Conjectures #20; **C. Toledo (cert-machine)** — Comparator-реплей `SmoothPoincare`
   с Lean и nanoda (38 мин, арендованная машина).

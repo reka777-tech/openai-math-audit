@@ -70,15 +70,16 @@ Three batches:
   TruncatedVojta, EffectiveVojta, VPVNP, YamabeFamily, MultitapeWeakETH, NearSquareRootMultiplication,
   SubexponentialSAT, LinearProgramming. Table: `data/verdicts_extra.md`, raw: `data/uncovered_results.jsonl`.
 - **1 config / 1 theorem** — `SmoothPoincareClearing` (`OAI.Geometry.SmoothPoincareClearing.smooth_dimension_four_false`):
-  Comparator ran 12.4 h, the Lean kernel accepted (log: `data/spc_comparator.log`). The first check of this solution
+  Comparator ran 12.4 h (Lean 4.34.1, mathlib `d13f23b7`, comparator v4.34.0, lean4export v4.34.0; corpus `d8a83e95`),
+  the Lean kernel accepted (log: `data/spc_comparator.log`). The first check of this solution
   module that we know of (same statement as `SmoothPoincare`, which Sutherland and Toledo checked; closure build
   — 3637 modules).
 
 **Comparator coverage (our 65 ∪ MathVet 417 ∪ Sutherland 27 ∪ Papex Labs 1) — 456 of 458 configs (99.6 %).**
 Accounting without double counting: 417 + 31 ours outside MathVet (34 of our 65 are already theirs) + 7
 Sutherland (of his 27, 20 are already ours) + 1 Papex (`Sunflower`: 27 Nov 2026, Comparator with the OpenAI
-config + nanoda; the Lean kernel and nanoda accepted) = 456. This is about "statement ↔ proof" pairs, not about
-whether the statements themselves are right. Uncovered: 2 — **ArithmeticHierarchy** (Papex, 2 Dec 2026:
+config + nanoda; the Lean kernel and nanoda accepted; snapshot `3344da59`) = 456. This is about "statement ↔ proof"
+pairs, not about whether the statements themselves are right. Lists per term: `data/coverage_accounting.md`. Uncovered: 2 — **ArithmeticHierarchy** (Papex, 2 Dec 2026:
 statement and axioms passed, but no kernel answered — machine recalled, nanoda stack overflow) and **nested
 Hodge** (33,170 modules; closure build in progress).
 
@@ -109,13 +110,13 @@ All 458 configs / 631 theorems parsed; details in `NOTE.en.md`, section "What a 
 ## Priority independent audits
 
 - [yuyauchuncn-dot/openai-math-audit](https://github.com/yuyauchuncn-dot/openai-math-audit) — citation graph, Lean coverage
-- [A. Sutherland (MIT)](https://math.mit.edu/~drew/) — independent checks (lean4export, several kernels: Lean default, nanoda, lean4lean, con-leche, con-ron, paranoid): 27 of our 38 uncovered configs — pass; BSD family (386) — 48/48
+- [A. Sutherland (MIT)](https://math.mit.edu/~drew/) — independent checks (lean4export, several kernels: Lean default, nanoda, lean4lean, con-leche, con-ron, paranoid): 27 of the 38 that remained uncovered after MathVet and our first 37 configs configs — pass; BSD family (386) — 48/48
 - [V. Podoliako — outside reading of the BSD statement files](https://www.alphaxiv.org/abs/2612.outside-reading-openai-bsd-statement-files.pdf) — reading the statement files of family 386, 11 Lean probes; no high/medium concerns
 - [ukbiwin-oss/openai-math-verification](https://github.com/ukbiwin-oss/openai-math-verification) — Comparator replication of 4 challenges, second kernel
 - [davegoldblatt/openai-zeta-proof-check](https://github.com/davegoldblatt/openai-zeta-proof-check) — zeta 7/8, two kernels
 - [unaltuzun/exponential-time-hypothesis-verify](https://github.com/unaltuzun/exponential-time-hypothesis-verify) — ETH, Comparator
 - [erenciracioglu-dotcom/openai-math-9-4-lean-check](https://github.com/erenciracioglu-dotcom/openai-math-9-4-lean-check) — ω ≤ 9/4 on Windows
-- [Papex Labs](https://papex.org/blog/what-is-lean-what-checked-in-lean-covers) — 55 claims, Comparator on 31 (OpenAI configs): Sunflower — pass (27 Nov), ArithmeticHierarchy — statement/axioms pass, no kernel answered (2 Dec)
+- [Papex Labs](https://papex.org/blog/what-is-lean-what-checked-in-lean-covers) — 55 claims, Comparator on 31 (OpenAI configs, snapshot `3344da59`; [RECORD](https://github.com/papexlabs/checks/blob/main/audit-oai-math-2026-11-24/RECORD.md)): Sunflower — pass (27 Nov, [PXC-627](https://papex.org/PXC-627)), ArithmeticHierarchy — statement/axioms pass, no kernel answered (2 Dec, [PXC-623](https://papex.org/PXC-623))
 - [erdosproblemaday.com (P. White)](https://www.erdosproblemaday.com/day/20-openai-sunflower-lean-replayed-and-535-follows) — rebuild and fresh kernel replay of Sunflower (7,315 modules), bridge to Formal Conjectures #20
 - [C. Toledo, cert-machine](https://carlostoledo.co/reports/smooth-poincare.html) — Comparator replay of SmoothPoincare (Lean + nanoda), 38 min on a rented machine
 - [MathVet](https://math.vet/openai-math) — fidelity table for 373 families (41% "as stated" / 25% narrower / 34% no Lean), Comparator on 417 of 419 challenges of their snapshot (401 sandboxed + 16)
@@ -136,6 +137,7 @@ data/verdicts.md           — summary table of 37 configs / 70 theorems (batch 
 data/verdicts_extra.md     — 28 configs / 59 theorems (follow-up)
 data/uncovered_results.jsonl — raw Comparator results of the follow-up
 data/spc_comparator.log    — Comparator log of the SmoothPoincareClearing run (12.4 h)
+data/coverage_accounting.md — coverage accounting 456/458 without double counting (config lists)
 data/manuscripts_verdicts.json — 120 manuscript ↔ statement verdicts (108/12)
 scripts/graph4.py          — import graph (all import forms: public/private/meta/all) and fan-in
 scripts/tensor_share.py    — Tensor core's share of each result's closure

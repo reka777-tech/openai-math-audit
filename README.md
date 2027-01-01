@@ -68,14 +68,16 @@ ABC ~23 %, e+π ~16 %, ERH ~11 %, Шанюэль ~2,4 %.
   TruncatedVojta, EffectiveVojta, VPVNP, YamabeFamily, MultitapeWeakETH, NearSquareRootMultiplication,
   SubexponentialSAT, LinearProgramming. Таблица: `data/verdicts_extra.md`, сырьё: `data/uncovered_results.jsonl`.
 - **1 конфиг / 1 теорема** — `SmoothPoincareClearing` (`OAI.Geometry.SmoothPoincareClearing.smooth_dimension_four_false`):
-  Comparator шёл 12,4 ч, ядро Lean приняло (лог — `data/spc_comparator.log`). Первая известная нам проверка этого
+  Comparator шёл 12,4 ч (Lean 4.34.1, mathlib `d13f23b7`, comparator v4.34.0, lean4export v4.34.0; корпус `d8a83e95`),
+  ядро Lean приняло (лог — `data/spc_comparator.log`). Первая известная нам проверка этого
   solution-модуля (утверждение то же, что у `SmoothPoincare`, который проверяли Sutherland и Toledo; сборка
   замыкания — 3637 модулей).
 
 **Покрытие Comparator (наши 65 ∪ MathVet 417 ∪ Sutherland 27 ∪ Papex Labs 1) — 456 из 458 конфигов (99,6 %).**
 Счёт без двойного учёта: 417 + 31 наших вне MathVet (34 из 65 у MathVet уже есть) + 7 Sutherland
 (из его 27 — 20 уже наши) + 1 Papex (`Sunflower`: 27.11.2026, Comparator с конфигом OpenAI + nanoda; Lean-ядро
-и nanoda приняли) = 456. Это про пары «постановка ↔ доказательство», а не про правильность самих постановок.
+и nanoda приняли; снимок `3344da59`) = 456. Это про пары «постановка ↔ доказательство», а не про правильность
+самих постановок. Списки конфигов по слагаемым — `data/coverage_accounting.md`.
 Не покрыто 2: **ArithmeticHierarchy** (Papex 02.12.2026: statement и аксиомы pass, но ни одно ядро не ответило —
 машину отозвали, nanoda stack overflow) и **вложенный Hodge** (33 170 модулей; сборка замыкания в работе).
 
@@ -105,13 +107,13 @@ challenge-формулировок (`.lean` в корне `ComparatorChallenges/
 ## Приоритетные независимые аудиты
 
 - [yuyauchuncn-dot/openai-math-audit](https://github.com/yuyauchuncn-dot/openai-math-audit) — граф цитирований, покрытие Lean
-- [A. Sutherland (MIT)](https://math.mit.edu/~drew/) — независимые проверки (lean4export, несколько ядер: Lean default, nanoda, lean4lean, con-leche, con-ron, paranoid): 27 из наших 38 непокрытых — pass; семейство BSD (386) — 48/48
+- [A. Sutherland (MIT)](https://math.mit.edu/~drew/) — независимые проверки (lean4export, несколько ядер: Lean default, nanoda, lean4lean, con-leche, con-ron, paranoid): 27 из 38, остававшихся непокрытыми после MathVet и наших первых 37 конфигов — pass; семейство BSD (386) — 48/48
 - [V. Podoliako — outside reading of the BSD statement files](https://www.alphaxiv.org/abs/2612.outside-reading-openai-bsd-statement-files.pdf) — чтение statement-файлов семейства 386, 11 Lean-проб; high/medium замечаний нет
 - [ukbiwin-oss/openai-math-verification](https://github.com/ukbiwin-oss/openai-math-verification) — Comparator-репликации 4 челленджей, второе ядро
 - [davegoldblatt/openai-zeta-proof-check](https://github.com/davegoldblatt/openai-zeta-proof-check) — zeta 7/8, два ядра
 - [unaltuzun/exponential-time-hypothesis-verify](https://github.com/unaltuzun/exponential-time-hypothesis-verify) — ETH, Comparator
 - [erenciracioglu-dotcom/openai-math-9-4-lean-check](https://github.com/erenciracioglu-dotcom/openai-math-9-4-lean-check) — ω ≤ 9/4 на Windows
-- [Papex Labs](https://papex.org/blog/what-is-lean-what-checked-in-lean-covers) — 55 заявлений, Comparator по 31 (конфиги OpenAI): Sunflower — pass (27.11), ArithmeticHierarchy — statement/аксиомы pass, ядра не ответили (02.12)
+- [Papex Labs](https://papex.org/blog/what-is-lean-what-checked-in-lean-covers) — 55 заявлений, Comparator по 31 (конфиги OpenAI, снимок `3344da59`; [RECORD](https://github.com/papexlabs/checks/blob/main/audit-oai-math-2026-11-24/RECORD.md)): Sunflower — pass (27.11, [PXC-627](https://papex.org/PXC-627)), ArithmeticHierarchy — statement/аксиомы pass, ядра не ответили (02.12, [PXC-623](https://papex.org/PXC-623))
 - [erdosproblemaday.com (P. White)](https://www.erdosproblemaday.com/day/20-openai-sunflower-lean-replayed-and-535-follows) — пересборка и свежий kernel replay Sunflower (7315 модулей), мост к Formal Conjectures #20
 - [C. Toledo, cert-machine](https://carlostoledo.co/reports/smooth-poincare.html) — Comparator-реплей SmoothPoincare (Lean + nanoda), 38 мин на арендованной машине
 - [MathVet](https://math.vet/openai-math) — fidelity-таблица по 373 семействам (41% «as stated» / 25% narrower / 34% без Lean), Comparator на 417 из 419 челленджей своего снимка (401 sandboxed + 16)
@@ -132,6 +134,7 @@ data/verdicts.md           — сводная таблица 37 конфигов
 data/verdicts_extra.md     — 28 конфигов / 59 теорем (добор)
 data/uncovered_results.jsonl — сырые результаты добора (Comparator)
 data/spc_comparator.log    — лог Comparator-прогона SmoothPoincareClearing (12,4 ч)
+data/coverage_accounting.md — учёт покрытия 456/458 без двойного счёта (списки конфигов)
 data/manuscripts_verdicts.json — 120 вердиктов «рукопись ↔ постановка» (108/12)
 scripts/graph4.py          — граф импортов (все формы import: public/private/meta/all) и fan-in
 scripts/tensor_share.py    — доля Tensor-ядра в замыкании каждого результата

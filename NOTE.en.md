@@ -31,12 +31,12 @@ This is a trust map for a 212,000-file Lean corpus. The audit does not answer "a
   that no discrepancies exist in the corpus.
 - **Comparator covers 456 of 458 configs (99.6 %)** when our runs (65 configs), MathVet's runs (417 of the 419
   challenge files of their 29 Oct snapshot: 401 sandboxed + 16; lists joined by name: 417 exact + 1 nested +
-  1 renamed), the independent checks of Andrew Sutherland (MIT: 27 of our 38 uncovered ones, several kernels —
+  1 renamed), the independent checks of Andrew Sutherland (MIT: 27 of the 38 that remained uncovered after MathVet and our first 37 configs ones, several kernels —
   Lean default, nanoda, lean4lean, con-leche, con-ron, paranoid) and one config by Papex Labs (`Sunflower`) are
   combined. **2 configs are not covered:** ArithmeticHierarchy (Papex, 2 Dec 2026: statement and axioms passed,
   but no kernel answered — machine recalled, nanoda stack overflow) and nested Hodge (≈33,170 modules; closure
   build in progress). Accounting without double counting: 417 (MathVet) + 31 ours outside MathVet (the other 34
-  of our 65 they already have) + 7 Sutherland (of his 27, 20 are already in ours) + 1 Papex = 456. Coverage is
+  of our 65 they already have) + 7 Sutherland (of his 27, 20 are already in ours) + 1 Papex = 456 (lists: `data/coverage_accounting.md`). Coverage is
   about the "statement ↔ proof" pairs, not about whether the statements themselves are right.
 
 Verification is a filter, not a pump: Lean and Comparator do not suggest new theorems, they just do not let an
@@ -103,7 +103,8 @@ exam paper; whether the paper itself is the right one is not its call.
 We ran **65 configs / 129 theorems** this way — all passed ("Your solution is okay!"): a first batch of 37
 configs / 70 theorems, 27 more configs / 58 theorems (Hirsch, Beal, FLT, ERH, abc, Vojta, Schanuel, VPVNP,
 YamabeFamily, MultitapeWeakETH, NearSquareRootMultiplication, SubexponentialSAT, LinearProgramming and others)
-and 1 config / 1 theorem — `SmoothPoincareClearing` (Comparator ran 12.4 h on a 3637-module closure; the first
+and 1 config / 1 theorem — `SmoothPoincareClearing` (Comparator ran 12.4 h on a 3637-module closure; Lean 4.34.1,
+mathlib `d13f23b7`, comparator v4.34.0, lean4export v4.34.0, corpus `d8a83e95`; the first
 check of this solution module that we know of — the statement is the same as `SmoothPoincare`, which Sutherland
 and Toledo checked). Two configs also with the independent Rust kernel (nanoda). Along the way we had to build Comparator on Windows without the Linux
 sandbox landrun: in the old comparator (v4.34.0) it is the only Linux-specific part; it is replaced by direct
@@ -184,7 +185,7 @@ turns from a cliché into a concrete list.
   snapshot `4eaee875`; our verdicts were cross-checked against theirs (no conflicts).
 - **Andrew Sutherland (MIT)** — independent checks on `math.mit.edu/~drew` pages (lean4export → isolated
   machines, Lean 4.34.1, several kernels: Lean default, nanoda, lean4lean, con-leche, con-ron, paranoid):
-  27 of our 38 uncovered configs — all pass; on the new BSD family (386, commit `25d68c0`) — 48/48.
+  27 of the 38 that remained uncovered after MathVet and our first 37 configs configs — all pass; on the new BSD family (386, commit `25d68c0`) — 48/48.
 - **HumanLean (ETH Zürich)** — proof faithfulness: discrepancies between a paper and its formalization.
 - **V. Podoliako, "An outside reading of the statement files of OpenAI's BSD family"** (alphaXiv, 20 Dec) —
   the same angle as our statement audit: reading the statement files of family 386, 11 Lean probes; no high
@@ -192,9 +193,10 @@ turns from a cliché into a concrete list.
 - **ukbiwin-oss/openai-math-verification** — independent Comparator replications of 4 challenges on two
   machines and the second kernel nanoda (13 challenges); `SubexponentialSAT` at `4eaee875` is accepted by
   both kernels.
-- **Papex Labs** (papex.org) — 55 claims, Comparator on 31 (OpenAI configs, 25 Nov snapshot): Sunflower —
-  pass (27 Nov, Lean kernel and nanoda), ArithmeticHierarchy — statement and axioms pass, but no kernel answered
-  (2 Dec: build 10 h 47 min, machine recalled, nanoda stack overflow).
+- **Papex Labs** (papex.org) — 55 claims, Comparator on 31 (OpenAI configs, snapshot `3344da59`; [RECORD](https://github.com/papexlabs/checks/blob/main/audit-oai-math-2026-11-24/RECORD.md)):
+  Sunflower — pass (27 Nov, Lean kernel and nanoda; [PXC-627](https://papex.org/PXC-627)), ArithmeticHierarchy —
+  statement and axioms pass, but no kernel answered (2 Dec: build 10 h 47 min, machine recalled, nanoda stack
+  overflow; [PXC-623](https://papex.org/PXC-623)).
 - **erdosproblemaday.com (P. White)** — rebuild and fresh kernel replay of Sunflower (7,315 modules), bridge to
   Formal Conjectures #20; **C. Toledo (cert-machine)** — Comparator replay of `SmoothPoincare` with Lean and
   nanoda (38 min, rented machine).
